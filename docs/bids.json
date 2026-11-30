@@ -1,9 +1,9 @@
 {
   "disclaimer": "Cash bids are collected from each facility's public bid page for reference only and may be delayed or out of date. Confirm with the elevator before hauling.",
-  "generated_at": "2026-11-30T21:23:45Z",
+  "generated_at": "2026-11-30T21:53:45Z",
   "locations": {
     "adm-cedar-rapids-ethanol": {
-      "as_of": "2026-11-30T21:19:38Z",
+      "as_of": "2026-11-30T21:49:37Z",
       "bids": [
         {
           "basis": -0.05,
@@ -111,7 +111,7 @@
       "source_name": "Cedar Rapids, IA"
     },
     "adm-clinton-bean-terminal-ia": {
-      "as_of": "2026-11-30T21:19:52Z",
+      "as_of": "2026-11-30T21:49:51Z",
       "bids": [
         {
           "basis": -0.19,
@@ -209,7 +209,7 @@
       "source_name": "Clinton, IA (Elevator)"
     },
     "adm-clinton-ethanol": {
-      "as_of": "2026-11-30T21:19:52Z",
+      "as_of": "2026-11-30T21:49:51Z",
       "bids": [
         {
           "basis": -0.19,
@@ -307,7 +307,7 @@
       "source_name": "Clinton, IA (Elevator)"
     },
     "adm-deerfield-mo": {
-      "as_of": "2026-11-30T21:20:10Z",
+      "as_of": "2026-11-30T21:50:09Z",
       "bids": [
         {
           "basis": 0.1,
@@ -405,7 +405,7 @@
       "source_name": "Deerfield, MO"
     },
     "adm-mexico-mo": {
-      "as_of": "2026-11-30T21:21:50Z",
+      "as_of": "2026-11-30T21:51:49Z",
       "bids": [
         {
           "basis": 0.15,
@@ -483,7 +483,7 @@
       "source_name": "Mexico, MO"
     },
     "adm-new-madrid-mo-portageville": {
-      "as_of": "2026-11-30T21:22:14Z",
+      "as_of": "2026-11-30T21:52:13Z",
       "bids": [
         {
           "basis": 0.33,
@@ -631,7 +631,7 @@
       "source_name": "New Madrid, MO"
     },
     "adm-north-terminal-st-louis-mo": {
-      "as_of": "2026-11-30T21:23:08Z",
+      "as_of": "2026-11-30T21:53:07Z",
       "bids": [
         {
           "basis": 0.13,
@@ -829,7 +829,7 @@
       "source_name": "St. Louis, MO (Elevator)"
     },
     "adm-st-louis-milling-mo": {
-      "as_of": "2026-11-30T21:23:08Z",
+      "as_of": "2026-11-30T21:53:07Z",
       "bids": [
         {
           "basis": 0.13,
@@ -1027,7 +1027,7 @@
       "source_name": "St. Louis, MO (Elevator)"
     },
     "ag-partners-cooperative-tarkio-mo": {
-      "as_of": "2026-11-30T15:06:31Z",
+      "as_of": "2026-11-30T15:37:21Z",
       "bids": [
         {
           "basis": -0.345,
@@ -1079,7 +1079,7 @@
       "source_name": "Tarkio"
     },
     "agp-aberdeen-sd": {
-      "as_of": "2026-11-30T21:17:33Z",
+      "as_of": "2026-11-30T21:47:31Z",
       "bids": [
         {
           "basis": -0.45,
@@ -1114,7 +1114,7 @@
       "source_name": "Aberdeen, SD"
     },
     "agp-chester-ne": {
-      "as_of": "2026-11-30T21:17:33Z",
+      "as_of": "2026-11-30T21:47:31Z",
       "bids": [
         {
           "basis": -0.75,
@@ -1133,7 +1133,7 @@
       "source_name": "Chester, NE"
     },
     "agp-cowles-ne": {
-      "as_of": "2026-11-30T21:17:33Z",
+      "as_of": "2026-11-30T21:47:31Z",
       "bids": [
         {
           "basis": -0.7,
@@ -1152,7 +1152,7 @@
       "source_name": "Cowles, NE"
     },
     "agp-david-city-ne": {
-      "as_of": "2026-11-30T21:17:33Z",
+      "as_of": "2026-11-30T21:47:31Z",
       "bids": [
         {
           "basis": -0.5,
@@ -1205,7 +1205,7 @@
       "source_name": "David City, NE"
     },
     "agp-dawson-mn": {
-      "as_of": "2026-11-30T21:17:33Z",
+      "as_of": "2026-11-30T21:47:31Z",
       "bids": [
         {
           "basis": -0.55,
@@ -1249,7 +1249,7 @@
       "source_name": "Dawson, MN"
     },
     "agp-eagle-grove-ia": {
-      "as_of": "2026-11-30T21:17:33Z",
+      "as_of": "2026-11-30T21:47:31Z",
       "bids": [
         {
           "basis": -0.4,
@@ -1302,7 +1302,7 @@
       "source_name": "Eagle Grove, IA"
     },
     "agp-emmetsburg-ia": {
-      "as_of": "2026-11-30T21:17:33Z",
+      "as_of": "2026-11-30T21:47:31Z",
       "bids": [
         {
           "basis": -0.4,
@@ -1355,7 +1355,7 @@
       "source_name": "Emmetsburg, IA"
     },
     "agp-fairfield-ne": {
-      "as_of": "2026-11-30T21:17:33Z",
+      "as_of": "2026-11-30T21:47:31Z",
       "bids": [
         {
           "basis": -0.7,
@@ -1374,7 +1374,7 @@
       "source_name": "Fairfield, NE"
     },
     "agp-hastings-ne-grain-terminal": {
-      "as_of": "2026-11-30T21:17:33Z",
+      "as_of": "2026-11-30T21:47:31Z",
       "bids": [
         {
           "basis": -0.7,
@@ -1393,7 +1393,7 @@
       "source_name": "Hastings, NE - Grain (Terminal)"
     },
     "agp-hastings-ne-soy-plant": {
-      "as_of": "2026-11-30T21:17:33Z",
+      "as_of": "2026-11-30T21:47:31Z",
       "bids": [
         {
           "basis": -0.6,
@@ -1410,7 +1410,7 @@
       "source_name": "Hastings, NE - Grain (Soy Plant)"
     },
     "agp-manning-ia": {
-      "as_of": "2026-11-30T21:17:33Z",
+      "as_of": "2026-11-30T21:47:31Z",
       "bids": [
         {
           "basis": -0.45,
@@ -1463,7 +1463,7 @@
       "source_name": "Manning, IA"
     },
     "agp-mason-city-ia": {
-      "as_of": "2026-11-30T21:17:33Z",
+      "as_of": "2026-11-30T21:47:31Z",
       "bids": [
         {
           "basis": -0.45,
@@ -1516,7 +1516,7 @@
       "source_name": "Mason City, IA"
     },
     "agp-sergeant-bluff-ia": {
-      "as_of": "2026-11-30T21:17:33Z",
+      "as_of": "2026-11-30T21:47:31Z",
       "bids": [
         {
           "basis": -0.45,
@@ -1569,7 +1569,7 @@
       "source_name": "Sergeant Bluff, IA"
     },
     "agp-sheldon-ia": {
-      "as_of": "2026-11-30T21:17:33Z",
+      "as_of": "2026-11-30T21:47:31Z",
       "bids": [
         {
           "basis": -0.55,
@@ -1622,7 +1622,7 @@
       "source_name": "Sheldon, IA"
     },
     "agp-st-joseph-mo": {
-      "as_of": "2026-11-30T21:17:33Z",
+      "as_of": "2026-11-30T21:47:31Z",
       "bids": [
         {
           "basis": -0.1,
@@ -1657,7 +1657,7 @@
       "source_name": "Saint Joseph, MO"
     },
     "agstate-alta-ia": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.5475,
@@ -1896,7 +1896,7 @@
       "source_name": "Alta"
     },
     "agstate-battle-creek-ia": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.5475,
@@ -2135,7 +2135,7 @@
       "source_name": "Battle Crk"
     },
     "agstate-cleghorn-ia": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.5475,
@@ -2374,7 +2374,7 @@
       "source_name": "Cleghorn"
     },
     "agstate-fonda-ia-approx": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.5475,
@@ -2613,7 +2613,7 @@
       "source_name": "Fonda"
     },
     "agstate-galva-ia": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.5475,
@@ -2852,7 +2852,7 @@
       "source_name": "Galva"
     },
     "agstate-holstein-ia": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.5475,
@@ -3091,7 +3091,7 @@
       "source_name": "Holstein"
     },
     "agstate-hospers-ia": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.4975,
@@ -3330,7 +3330,7 @@
       "source_name": "Hospers"
     },
     "agstate-maurice-ia": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.4975,
@@ -3569,7 +3569,7 @@
       "source_name": "Maurice"
     },
     "agstate-nemaha-ia": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.4775,
@@ -3698,7 +3698,7 @@
       "source_name": "Nemaha"
     },
     "agstate-paullina-ia": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.4975,
@@ -3937,7 +3937,7 @@
       "source_name": "Paullina"
     },
     "agstate-peterson-ia": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.5475,
@@ -4176,7 +4176,7 @@
       "source_name": "Peterson"
     },
     "agstate-royal-ia": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.5475,
@@ -4415,7 +4415,7 @@
       "source_name": "Royal"
     },
     "cargill-beardstown-il": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.02,
@@ -4676,7 +4676,7 @@
       "source_name": "Beardstown, CAH"
     },
     "cargill-bettendorf-ia": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.28,
@@ -4893,7 +4893,7 @@
       "source_name": "Bettendorf, CAH"
     },
     "cargill-bloomington-il": {
-      "as_of": "2026-11-30T15:05:54Z",
+      "as_of": "2026-11-30T15:37:21Z",
       "bids": [
         {
           "basis": 0.2,
@@ -4956,7 +4956,7 @@
       "source_name": "Bloomington, GOS"
     },
     "cargill-buffalo-island-charleston-mo": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": 0.3,
@@ -5096,7 +5096,7 @@
       "source_name": "Buffalo Island, CAH"
     },
     "cargill-cedar-rapids-east-ia": {
-      "as_of": "2026-11-30T15:05:54Z",
+      "as_of": "2026-11-30T15:37:21Z",
       "bids": [
         {
           "basis": -0.25,
@@ -5192,7 +5192,7 @@
       "source_name": "Cedar Rapids East, GOS"
     },
     "cargill-cedar-rapids-mill-ia": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.1,
@@ -5354,7 +5354,7 @@
       "source_name": "Cedar Rapids, SSNA"
     },
     "cargill-east-st-louis-il": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": 0.23,
@@ -5626,7 +5626,7 @@
       "source_name": "East St. Louis, CAH"
     },
     "cargill-eddyville": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.15,
@@ -5821,7 +5821,7 @@
       "source_name": "Eddyville, SSNA"
     },
     "cargill-eddyville-ia": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.15,
@@ -6016,7 +6016,7 @@
       "source_name": "Eddyville, SSNA"
     },
     "cargill-florence-pittsfield-il": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.02,
@@ -6277,7 +6277,7 @@
       "source_name": "Florence, CAH"
     },
     "cargill-forest-city-mo": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.35,
@@ -6461,7 +6461,7 @@
       "source_name": "Forest City (MO), CAH"
     },
     "cargill-frederick-beardstown-il": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.02,
@@ -6722,7 +6722,7 @@
       "source_name": "Frederick, CAH"
     },
     "cargill-gibson-city-il": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": 0.0,
@@ -6928,7 +6928,7 @@
       "source_name": "Gibson City, CAH"
     },
     "cargill-gibson-city-il-dlvd-bunge": {
-      "as_of": "2026-11-30T15:05:54Z",
+      "as_of": "2026-11-30T15:37:21Z",
       "bids": [
         {
           "basis": 0.2,
@@ -6991,7 +6991,7 @@
       "source_name": "Cargill, CAH (Dlvd Bunge, Gibson City, IL)"
     },
     "cargill-gilman-il": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.15,
@@ -7219,7 +7219,7 @@
       "source_name": "Gilman, CAH"
     },
     "cargill-havana-il": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": 0.0,
@@ -7480,7 +7480,7 @@
       "source_name": "Havana, CAH"
     },
     "cargill-iowa-falls-ia": {
-      "as_of": "2026-11-30T15:05:54Z",
+      "as_of": "2026-11-30T15:37:21Z",
       "bids": [
         {
           "basis": -0.35,
@@ -7576,7 +7576,7 @@
       "source_name": "Iowa Falls, GOS"
     },
     "cargill-kansas-city-mo": {
-      "as_of": "2026-11-30T15:05:54Z",
+      "as_of": "2026-11-30T15:37:21Z",
       "bids": [
         {
           "basis": 0.15,
@@ -7661,7 +7661,7 @@
       "source_name": "Kansas City, GOS"
     },
     "cargill-kansas-city-mo-2306-rochester": {
-      "as_of": "2026-11-30T15:05:54Z",
+      "as_of": "2026-11-30T15:37:21Z",
       "bids": [
         {
           "basis": 0.15,
@@ -7746,7 +7746,7 @@
       "source_name": "Kansas City, GOS"
     },
     "cargill-keithsburg-il": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.25,
@@ -7762,8 +7762,8 @@
         {
           "basis": -0.15,
           "cash": 4.255,
-          "delivery_end": "2026-12-04",
-          "delivery_label": "Dec 1-4 2026",
+          "delivery_end": "2026-12-08",
+          "delivery_label": "Dec 1-8 2026",
           "delivery_start": "2026-12-01",
           "futures": 4.405,
           "futures_change": -0.0625,
@@ -7848,9 +7848,9 @@
           "grain": "corn"
         },
         {
-          "basis": -0.15,
-          "cash": 12.46,
-          "delivery_end": "2026-12-04",
+          "basis": -0.1,
+          "cash": 12.51,
+          "delivery_end": "2026-12-08",
           "delivery_label": "Nov/Dec 2026",
           "delivery_start": "2026-11-01",
           "futures": 12.61,
@@ -7941,7 +7941,7 @@
       "source_name": "Keithsburg, CAH"
     },
     "cargill-lacon-il": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.08,
@@ -8180,7 +8180,7 @@
       "source_name": "Lacon, CAH"
     },
     "cargill-meredosia-il": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.02,
@@ -8441,7 +8441,7 @@
       "source_name": "Meredosia, CAH"
     },
     "cargill-muscatine-ia": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.25,
@@ -8625,11 +8625,11 @@
       "source_name": "Muscatine, CAH"
     },
     "cargill-new-boston-il": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
-          "basis": -0.25,
-          "cash": 4.155,
+          "basis": -0.15,
+          "cash": 4.255,
           "delivery_end": "2026-11-30",
           "delivery_label": "Nov 2026",
           "delivery_start": "2026-11-01",
@@ -8641,8 +8641,8 @@
         {
           "basis": -0.15,
           "cash": 4.255,
-          "delivery_end": "2026-12-04",
-          "delivery_label": "Dec 1-4 2026",
+          "delivery_end": "2026-12-08",
+          "delivery_label": "Dec 1-8 2026",
           "delivery_start": "2026-12-01",
           "futures": 4.405,
           "futures_change": -0.0625,
@@ -8727,9 +8727,9 @@
           "grain": "corn"
         },
         {
-          "basis": -0.15,
-          "cash": 12.46,
-          "delivery_end": "2026-12-04",
+          "basis": -0.1,
+          "cash": 12.51,
+          "delivery_end": "2026-12-08",
           "delivery_label": "Nov/Dec 2026",
           "delivery_start": "2026-11-01",
           "futures": 12.61,
@@ -8820,7 +8820,7 @@
       "source_name": "New Boston, CAH"
     },
     "cargill-new-madrid-mo": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": 0.3,
@@ -8960,7 +8960,7 @@
       "source_name": "New Madrid, CAH"
     },
     "cargill-paris-mill-il": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": 0.05,
@@ -9001,7 +9001,7 @@
       "source_name": "Paris Mill, SSNA"
     },
     "cargill-sioux-city-ia": {
-      "as_of": "2026-11-30T15:05:54Z",
+      "as_of": "2026-11-30T15:37:21Z",
       "bids": [
         {
           "basis": -0.25,
@@ -9086,7 +9086,7 @@
       "source_name": "Sioux City, GOS"
     },
     "cargill-spring-valley-south-granville-il": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.08,
@@ -9325,7 +9325,7 @@
       "source_name": "Spring Valley South, CAH"
     },
     "cfe-feed-mill-ocheyedan": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.4875,
@@ -9586,7 +9586,7 @@
       "source_name": "CFE Ocheyedan"
     },
     "cgb-cottonwood-point-caruthersville-mo": {
-      "as_of": "2026-11-30T15:10:36Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": 0.385,
@@ -9616,11 +9616,11 @@
       "source_name": "CGB CARUTHERSVILLE"
     },
     "cgb-dallas-city-il": {
-      "as_of": "2026-11-30T15:11:56Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
-          "basis": -0.1175,
-          "cash": 4.45,
+          "basis": -0.0975,
+          "cash": 4.47,
           "delivery_end": "2027-03-31",
           "delivery_label": "Mar 16-31 2027",
           "delivery_start": "2027-03-16",
@@ -9630,8 +9630,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.1175,
-          "cash": 4.55,
+          "basis": -0.1075,
+          "cash": 4.56,
           "delivery_end": "2027-04-30",
           "delivery_label": "Apr 2027",
           "delivery_start": "2027-04-01",
@@ -9641,8 +9641,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.1175,
-          "cash": 4.55,
+          "basis": -0.1075,
+          "cash": 4.56,
           "delivery_end": "2027-05-31",
           "delivery_label": "May 2027",
           "delivery_start": "2027-05-01",
@@ -9674,8 +9674,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.155,
-          "cash": 12.47,
+          "basis": -0.085,
+          "cash": 12.54,
           "delivery_end": "2027-03-31",
           "delivery_label": "Mar 16-31 2027",
           "delivery_start": "2027-03-16",
@@ -9734,7 +9734,7 @@
       "source_name": "CGB - DALLAS CITY"
     },
     "cgb-dorena-east-prairie-mo": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": 0.265,
@@ -9852,7 +9852,7 @@
       "source_name": "CGB DORENA"
     },
     "cgb-dwight-il": {
-      "as_of": "2026-11-30T15:10:21Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.0975,
@@ -9904,7 +9904,7 @@
       "source_name": "CGB DWIGHT"
     },
     "cgb-enfield-il": {
-      "as_of": "2026-11-30T15:11:56Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": 0.055,
@@ -10044,7 +10044,7 @@
       "source_name": "CGB ENFIELD"
     },
     "cgb-lagrange-mo": {
-      "as_of": "2026-11-30T15:10:36Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.105,
@@ -10162,7 +10162,7 @@
       "source_name": "CGB - LAGRANGE"
     },
     "cgb-louisiana-mo": {
-      "as_of": "2026-11-30T15:10:36Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.105,
@@ -10302,7 +10302,7 @@
       "source_name": "CGB - LOUISIANA"
     },
     "cgb-mt-carroll-il": {
-      "as_of": "2026-11-30T15:10:36Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.355,
@@ -10354,7 +10354,7 @@
       "source_name": "CGB MT CARROLL"
     },
     "cgb-niota-il": {
-      "as_of": "2026-11-30T15:11:56Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.3275,
@@ -10494,7 +10494,7 @@
       "source_name": "CGB - COLUSA"
     },
     "cgb-portageville-mo": {
-      "as_of": "2026-11-30T15:10:36Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": 0.305,
@@ -10546,7 +10546,7 @@
       "source_name": "CGB LINDA"
     },
     "cgb-semo-port-scott-city-mo": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": 0.225,
@@ -10675,7 +10675,7 @@
       "source_name": "CGB SCOTT CITY"
     },
     "chs-oilseed-processing-fairmont-mn": {
-      "as_of": "2026-11-30T21:17:31Z",
+      "as_of": "2026-11-30T21:47:29Z",
       "bids": [
         {
           "basis": -0.1,
@@ -10793,7 +10793,7 @@
       "source_name": "Fairmont"
     },
     "chs-oilseed-processing-mankato-mn": {
-      "as_of": "2026-11-30T21:17:31Z",
+      "as_of": "2026-11-30T21:47:29Z",
       "bids": [
         {
           "basis": -0.15,
@@ -10911,7 +10911,7 @@
       "source_name": "Mankato"
     },
     "chs-pipestone-grain-mn": {
-      "as_of": "2026-11-30T21:17:31Z",
+      "as_of": "2026-11-30T21:47:29Z",
       "bids": [
         {
           "basis": -0.6,
@@ -11003,7 +11003,7 @@
       "source_name": "Pipestone"
     },
     "chs-savage-terminal-mn": {
-      "as_of": "2026-11-30T21:17:31Z",
+      "as_of": "2026-11-30T21:47:29Z",
       "bids": [
         {
           "basis": -0.52,
@@ -11174,7 +11174,7 @@
       "source_name": "Savage"
     },
     "chs-tracy-mn": {
-      "as_of": "2026-11-30T21:17:31Z",
+      "as_of": "2026-11-30T21:47:29Z",
       "bids": [
         {
           "basis": -0.6,
@@ -11266,7 +11266,7 @@
       "source_name": "Tracy"
     },
     "chs-winona-river-and-rail-mn": {
-      "as_of": "2026-11-30T21:17:31Z",
+      "as_of": "2026-11-30T21:47:29Z",
       "bids": [
         {
           "basis": -0.35,
@@ -11420,7 +11420,7 @@
       "source_name": "Winona"
     },
     "consolidated-grain-barge-cgb-fayette-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.4375,
@@ -11494,7 +11494,7 @@
       "source_name": "CGB FAYETTE"
     },
     "craig-supply-grain-mo": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.605,
@@ -11601,7 +11601,7 @@
       "source_name": "Craig Grain"
     },
     "ctlc-cahokia-il": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": 0.295,
@@ -11615,8 +11615,8 @@
           "grain": "corn"
         },
         {
-          "basis": 0.2525,
-          "cash": 4.82,
+          "basis": 0.2425,
+          "cash": 4.81,
           "delivery_end": "2027-01-31",
           "delivery_label": "Jan 2027",
           "delivery_start": "2027-01-01",
@@ -11648,8 +11648,8 @@
           "grain": "corn"
         },
         {
-          "basis": 0.2325,
-          "cash": 4.9,
+          "basis": 0.2425,
+          "cash": 4.91,
           "delivery_end": "2027-04-30",
           "delivery_label": "Apr 2027",
           "delivery_start": "2027-04-01",
@@ -11659,8 +11659,8 @@
           "grain": "corn"
         },
         {
-          "basis": 0.2625,
-          "cash": 4.93,
+          "basis": 0.2725,
+          "cash": 4.94,
           "delivery_end": "2027-05-31",
           "delivery_label": "May 2027",
           "delivery_start": "2027-05-01",
@@ -11681,8 +11681,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.1275,
-          "cash": 4.73,
+          "basis": -0.1375,
+          "cash": 4.72,
           "delivery_end": "2027-11-30",
           "delivery_label": "Oct/Nov 2027",
           "delivery_start": "2027-10-01",
@@ -11714,8 +11714,8 @@
           "grain": "soybeans"
         },
         {
-          "basis": 0.375,
-          "cash": 13.0,
+          "basis": 0.415,
+          "cash": 13.04,
           "delivery_end": "2027-02-28",
           "delivery_label": "Feb 2027",
           "delivery_start": "2027-02-01",
@@ -11725,8 +11725,8 @@
           "grain": "soybeans"
         },
         {
-          "basis": 0.385,
-          "cash": 13.01,
+          "basis": 0.395,
+          "cash": 13.02,
           "delivery_end": "2027-03-31",
           "delivery_label": "Mar 2027",
           "delivery_start": "2027-03-01",
@@ -11785,7 +11785,7 @@
       "source_name": "CGB - CAHOKIA"
     },
     "ctlc-east-hannibal-il": {
-      "as_of": "2026-11-30T15:10:36Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.105,
@@ -11914,7 +11914,7 @@
       "source_name": "CGB - EAST HANNIBAL"
     },
     "ctlc-gladstone-il": {
-      "as_of": "2026-11-30T15:11:56Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.2875,
@@ -11994,8 +11994,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.1,
-          "cash": 12.51,
+          "basis": -0.13,
+          "cash": 12.48,
           "delivery_end": "2026-12-31",
           "delivery_label": "Dec 2026",
           "delivery_start": "2026-12-01",
@@ -12005,8 +12005,8 @@
           "grain": "soybeans"
         },
         {
-          "basis": -0.215,
-          "cash": 12.41,
+          "basis": -0.175,
+          "cash": 12.45,
           "delivery_end": "2027-03-31",
           "delivery_label": "Mar 16-31 2027",
           "delivery_start": "2027-03-16",
@@ -12065,7 +12065,7 @@
       "source_name": "CGB - GLADSTONE BLUFF"
     },
     "ctlc-mound-city-il": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": 0.335,
@@ -12216,7 +12216,7 @@
       "source_name": "CGB MOUND CITY"
     },
     "ctlc-naples-il": {
-      "as_of": "2026-11-30T15:10:36Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": 0.055,
@@ -12323,7 +12323,7 @@
       "source_name": "CGB - NAPLES"
     },
     "cva-81-20-mclean-ne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.425,
@@ -12463,7 +12463,7 @@
       "source_name": "81-20"
     },
     "cva-ainsworth-ne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:34:30Z",
       "bids": [
         {
           "basis": -0.495,
@@ -12526,7 +12526,7 @@
       "source_name": "Ainsworth"
     },
     "cva-akron-ia": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.425,
@@ -12655,7 +12655,7 @@
       "source_name": "Akron"
     },
     "cva-bee-ne": {
-      "as_of": "2026-11-30T14:57:00Z",
+      "as_of": "2026-11-30T15:28:44Z",
       "bids": [
         {
           "basis": -0.425,
@@ -12685,7 +12685,7 @@
       "source_name": "Bee"
     },
     "cva-benedict-ne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.445,
@@ -12803,7 +12803,7 @@
       "source_name": "Benedict"
     },
     "cva-bloomfield-ne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:34:30Z",
       "bids": [
         {
           "basis": -0.265,
@@ -12844,7 +12844,7 @@
       "source_name": "MG Waldbaum - Bloomfield"
     },
     "cva-bow-valley-ne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.625,
@@ -12962,7 +12962,7 @@
       "source_name": "Bow Valley"
     },
     "cva-bradshaw-ne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.295,
@@ -13124,7 +13124,7 @@
       "source_name": "Bradshaw"
     },
     "cva-east-hub-oakland-ne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.335,
@@ -13242,7 +13242,7 @@
       "source_name": "East Hub"
     },
     "cva-elgin-ne": {
-      "as_of": "2026-11-30T15:04:27Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.235,
@@ -13382,7 +13382,7 @@
       "source_name": "Elgin"
     },
     "cva-fullerton-ne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.195,
@@ -13511,7 +13511,7 @@
       "source_name": "Fullerton"
     },
     "cva-hampton-ne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.295,
@@ -13673,7 +13673,7 @@
       "source_name": "Hampton"
     },
     "cva-hinton-ia": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.265,
@@ -13802,7 +13802,7 @@
       "source_name": "Hinton"
     },
     "cva-hordville-ne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:34:30Z",
       "bids": [
         {
           "basis": -0.345,
@@ -13898,7 +13898,7 @@
       "source_name": "Hordville"
     },
     "cva-humphrey-ne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.275,
@@ -14016,7 +14016,7 @@
       "source_name": "Humphrey"
     },
     "cva-laurel-ne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.425,
@@ -14156,7 +14156,7 @@
       "source_name": "Laurel"
     },
     "cva-monroe-ne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.175,
@@ -14318,7 +14318,7 @@
       "source_name": "Monroe"
     },
     "cva-oyens-ia": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.265,
@@ -14447,7 +14447,7 @@
       "source_name": "Oyens"
     },
     "cva-petersburg-ne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.305,
@@ -14565,7 +14565,7 @@
       "source_name": "Petersburg"
     },
     "cva-polk-ne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.345,
@@ -14683,7 +14683,7 @@
       "source_name": "Polk"
     },
     "cva-rising-city-ne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.355,
@@ -14801,7 +14801,7 @@
       "source_name": "Rising City"
     },
     "cva-royal-ne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.375,
@@ -14963,7 +14963,7 @@
       "source_name": "Royal"
     },
     "cva-scribner-ne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.465,
@@ -15081,7 +15081,7 @@
       "source_name": "Scribner"
     },
     "cva-shelby-ne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.325,
@@ -15210,7 +15210,7 @@
       "source_name": "Shelby"
     },
     "cva-st-edward-ne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.275,
@@ -15328,7 +15328,7 @@
       "source_name": "St Edward"
     },
     "cva-stromsburg-ne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.345,
@@ -15479,7 +15479,7 @@
       "source_name": "Stromsburg"
     },
     "cva-tamora-ne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.315,
@@ -15652,7 +15652,7 @@
       "source_name": "Tamora"
     },
     "cva-tilden-ne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.305,
@@ -15770,7 +15770,7 @@
       "source_name": "Tilden"
     },
     "cva-ulysses-ne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.415,
@@ -15899,7 +15899,7 @@
       "source_name": "Ulysses"
     },
     "cva-utica-ne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.275,
@@ -16017,7 +16017,7 @@
       "source_name": "Utica"
     },
     "cva-waco-ne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.365,
@@ -16146,7 +16146,7 @@
       "source_name": "Waco"
     },
     "cva-wakefield-ne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:34:30Z",
       "bids": [
         {
           "basis": -0.445,
@@ -16187,7 +16187,7 @@
       "source_name": "MG Waldbaum - Wakefield"
     },
     "elite-octane-atlantic-ethanol": {
-      "as_of": "2026-11-30T21:17:45Z",
+      "as_of": "2026-11-30T21:47:43Z",
       "bids": [
         {
           "basis": -0.45,
@@ -16415,7 +16415,7 @@
       "source_name": "Elite Octane"
     },
     "faas-feed-grain-inc-webster-ia": {
-      "as_of": "2026-11-30T15:05:54Z",
+      "as_of": "2026-11-30T15:37:21Z",
       "bids": [
         {
           "basis": -0.85,
@@ -16434,7 +16434,7 @@
       "source_name": "Webster/Keswick"
     },
     "farmers-elevator-exchange-monroe-city-mo": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.155,
@@ -16486,7 +16486,7 @@
       "source_name": "Farmers Elevator & Exchange"
     },
     "farmers-elevator-supply-clinton-mo": {
-      "as_of": "2026-11-30T15:06:31Z",
+      "as_of": "2026-11-30T15:37:21Z",
       "bids": [
         {
           "basis": -0.195,
@@ -16527,7 +16527,7 @@
       "source_name": "Clinton"
     },
     "farmers-win-coop-houston-mn": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.6975,
@@ -16667,7 +16667,7 @@
       "source_name": "Houston"
     },
     "farmers-win-coop-rushford-mn": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.7075,
@@ -16807,7 +16807,7 @@
       "source_name": "Rushford"
     },
     "five-star-cooperative-burchinal-ia": {
-      "as_of": "2026-11-30T21:17:53Z",
+      "as_of": "2026-11-30T21:47:52Z",
       "bids": [
         {
           "basis": -0.42,
@@ -17007,7 +17007,7 @@
       "source_name": "Burchinal"
     },
     "five-star-cooperative-dougherty-ia": {
-      "as_of": "2026-11-30T21:17:53Z",
+      "as_of": "2026-11-30T21:47:52Z",
       "bids": [
         {
           "basis": -0.42,
@@ -17207,7 +17207,7 @@
       "source_name": "Dougherty"
     },
     "five-star-cooperative-hanlontown-ia": {
-      "as_of": "2026-11-30T21:17:53Z",
+      "as_of": "2026-11-30T21:47:52Z",
       "bids": [
         {
           "basis": -0.45,
@@ -17407,7 +17407,7 @@
       "source_name": "Hanlontown"
     },
     "five-star-cooperative-ionia-ia": {
-      "as_of": "2026-11-30T21:17:53Z",
+      "as_of": "2026-11-30T21:47:52Z",
       "bids": [
         {
           "basis": -0.41,
@@ -17607,7 +17607,7 @@
       "source_name": "Ionia"
     },
     "five-star-cooperative-klemme-ia": {
-      "as_of": "2026-11-30T21:17:53Z",
+      "as_of": "2026-11-30T21:47:52Z",
       "bids": [
         {
           "basis": -0.33,
@@ -17722,7 +17722,7 @@
       "source_name": "Klemme"
     },
     "five-star-cooperative-lawler-ia": {
-      "as_of": "2026-11-30T21:17:53Z",
+      "as_of": "2026-11-30T21:47:52Z",
       "bids": [
         {
           "basis": -0.38,
@@ -17922,7 +17922,7 @@
       "source_name": "Lawler"
     },
     "five-star-cooperative-lime-springs-ia": {
-      "as_of": "2026-11-30T21:17:53Z",
+      "as_of": "2026-11-30T21:47:52Z",
       "bids": [
         {
           "basis": -0.5,
@@ -18122,7 +18122,7 @@
       "source_name": "Lime Springs"
     },
     "five-star-cooperative-nashua-ia": {
-      "as_of": "2026-11-30T21:17:53Z",
+      "as_of": "2026-11-30T21:47:52Z",
       "bids": [
         {
           "basis": -0.42,
@@ -18322,7 +18322,7 @@
       "source_name": "Nashua"
     },
     "five-star-cooperative-new-hampton-ia": {
-      "as_of": "2026-11-30T21:17:53Z",
+      "as_of": "2026-11-30T21:47:52Z",
       "bids": [
         {
           "basis": -0.35,
@@ -18514,7 +18514,7 @@
       "source_name": "New Hampton"
     },
     "five-star-cooperative-north-washington-ia": {
-      "as_of": "2026-11-30T21:17:53Z",
+      "as_of": "2026-11-30T21:47:52Z",
       "bids": [
         {
           "basis": -0.41,
@@ -18714,7 +18714,7 @@
       "source_name": "North Washington"
     },
     "five-star-cooperative-rockwell-ia": {
-      "as_of": "2026-11-30T21:17:53Z",
+      "as_of": "2026-11-30T21:47:52Z",
       "bids": [
         {
           "basis": -0.42,
@@ -18914,7 +18914,7 @@
       "source_name": "Rockwell"
     },
     "five-star-cooperative-scarville-ia": {
-      "as_of": "2026-11-30T21:17:53Z",
+      "as_of": "2026-11-30T21:47:52Z",
       "bids": [
         {
           "basis": -0.47,
@@ -19114,7 +19114,7 @@
       "source_name": "Scarville"
     },
     "five-star-cooperative-sheffield-ia": {
-      "as_of": "2026-11-30T21:17:53Z",
+      "as_of": "2026-11-30T21:47:52Z",
       "bids": [
         {
           "basis": -0.44,
@@ -19314,7 +19314,7 @@
       "source_name": "Sheffield"
     },
     "five-star-cooperative-ventura-ia": {
-      "as_of": "2026-11-30T21:17:53Z",
+      "as_of": "2026-11-30T21:47:52Z",
       "bids": [
         {
           "basis": -0.42,
@@ -19514,7 +19514,7 @@
       "source_name": "Ventura"
     },
     "flint-hill-resources-poet-arthur-ethanol": {
-      "as_of": "2026-11-30T21:18:02Z",
+      "as_of": "2026-11-30T21:48:01Z",
       "bids": [
         {
           "basis": -0.22,
@@ -19612,7 +19612,7 @@
       "source_name": "Arthur, IA"
     },
     "flint-hills-poet-ethanol-menlo": {
-      "as_of": "2026-11-30T21:18:52Z",
+      "as_of": "2026-11-30T21:48:51Z",
       "bids": [
         {
           "basis": -0.13,
@@ -19710,7 +19710,7 @@
       "source_name": "Menlo, IA"
     },
     "flint-hills-resources-poet-shell-rock-ethanol": {
-      "as_of": "2026-11-30T21:19:08Z",
+      "as_of": "2026-11-30T21:49:07Z",
       "bids": [
         {
           "basis": -0.2,
@@ -19818,7 +19818,7 @@
       "source_name": "Shell Rock, IA"
     },
     "gold-eagle-coop-clarion": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4495,
@@ -19903,7 +19903,7 @@
       "source_name": "CLARION"
     },
     "gold-eagle-coop-clarion-annex": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4495,
@@ -19988,7 +19988,7 @@
       "source_name": "CLARION"
     },
     "gold-eagle-coop-corwith": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4495,
@@ -20073,7 +20073,7 @@
       "source_name": "CORWITH"
     },
     "gold-eagle-coop-eagle-grove": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.3995,
@@ -20158,7 +20158,7 @@
       "source_name": "EAGLE GROVE"
     },
     "gold-eagle-coop-eagle-grove-feedmill": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.3995,
@@ -20243,7 +20243,7 @@
       "source_name": "EAGLE GROVE"
     },
     "gold-eagle-coop-forest-city": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4495,
@@ -20328,7 +20328,7 @@
       "source_name": "Forest City"
     },
     "gold-eagle-coop-galbraith-lu-verne": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4495,
@@ -20413,7 +20413,7 @@
       "source_name": "GALBRAITH"
     },
     "gold-eagle-coop-galt-feed-mill": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4495,
@@ -20498,7 +20498,7 @@
       "source_name": "GALT FEED MILL"
     },
     "gold-eagle-coop-goldfield": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.3995,
@@ -20583,7 +20583,7 @@
       "source_name": "GOLDFIELD"
     },
     "gold-eagle-coop-hardy": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4495,
@@ -20668,7 +20668,7 @@
       "source_name": "HARDY"
     },
     "gold-eagle-coop-hawkeye-pride": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:34:30Z",
       "bids": [
         {
           "basis": -0.3495,
@@ -20709,7 +20709,7 @@
       "source_name": "HAWKEYE PRIDE"
     },
     "gold-eagle-coop-holmes": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4495,
@@ -20794,7 +20794,7 @@
       "source_name": "HOLMES"
     },
     "gold-eagle-coop-hutchins": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4495,
@@ -20879,7 +20879,7 @@
       "source_name": "HUTCHINS"
     },
     "gold-eagle-coop-kanawha": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4495,
@@ -20964,7 +20964,7 @@
       "source_name": "KANAWHA"
     },
     "gold-eagle-coop-kiester-mn": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.5695,
@@ -21049,7 +21049,7 @@
       "source_name": "Kiester"
     },
     "gold-eagle-coop-leland": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4495,
@@ -21134,7 +21134,7 @@
       "source_name": "Leland"
     },
     "gold-eagle-coop-livermore": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4495,
@@ -21219,7 +21219,7 @@
       "source_name": "LIVERMORE"
     },
     "gold-eagle-coop-renwick": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4495,
@@ -21304,7 +21304,7 @@
       "source_name": "RENWICK"
     },
     "gold-eagle-coop-thompson": {
-      "as_of": "2026-11-30T15:02:11Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.7,
@@ -21356,7 +21356,7 @@
       "source_name": "THOMPSON"
     },
     "gold-eagle-coop-thor": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4495,
@@ -21441,7 +21441,7 @@
       "source_name": "THOR"
     },
     "gold-eagle-coop-titonka": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4495,
@@ -21526,7 +21526,7 @@
       "source_name": "TITONKA"
     },
     "gold-eagle-coop-titonka-north": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4495,
@@ -21611,7 +21611,7 @@
       "source_name": "TITONKA"
     },
     "gold-eagle-coop-wesley": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4495,
@@ -21696,7 +21696,7 @@
       "source_name": "WESLEY"
     },
     "gold-eagle-coop-woden": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4495,
@@ -21781,7 +21781,7 @@
       "source_name": "WODEN"
     },
     "golden-grain-ethanol-mason-city": {
-      "as_of": "2026-11-30T21:17:53Z",
+      "as_of": "2026-11-30T21:47:52Z",
       "bids": [
         {
           "basis": -0.38,
@@ -21899,7 +21899,7 @@
       "source_name": "Golden Grain Energy"
     },
     "hartog-elevator-inc-sanborn-ia": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.4875,
@@ -27615,7 +27615,7 @@
       "source_name": "WOODWARD"
     },
     "hull-coop-sheldon-feed-mill-ia": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.38,
@@ -27755,7 +27755,7 @@
       "source_name": "Hull"
     },
     "hull-cooperative-association-ia": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.38,
@@ -27895,7 +27895,7 @@
       "source_name": "Hull"
     },
     "innovative-ag-services-co-independence-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.5375,
@@ -28013,7 +28013,7 @@
       "source_name": "Independen"
     },
     "innovative-ag-services-co-manchester-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.5375,
@@ -28131,7 +28131,7 @@
       "source_name": "Manchester"
     },
     "innovative-ag-services-monticello-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.4475,
@@ -28447,7 +28447,7 @@
       "source_name": "Monticello"
     },
     "jbs-live-pork-centralia-mo": {
-      "as_of": "2026-11-30T15:10:21Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": 0.0,
@@ -28532,7 +28532,7 @@
       "source_name": "Centralia, MO Feed Mill"
     },
     "jbs-live-pork-fairfax-mo": {
-      "as_of": "2026-11-30T15:10:21Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.2,
@@ -28562,33 +28562,33 @@
       "source_name": "Mill 240 at Tarkio, MO Feed Mill"
     },
     "key-coop-barnes-city-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
-          "basis": -0.325,
-          "cash": 4.08,
+          "basis": -0.4675,
+          "cash": 4.1,
           "delivery_end": "2026-11-30",
           "delivery_label": "Nov 2026",
           "delivery_start": "2026-11-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
-          "basis": -0.325,
-          "cash": 4.08,
+          "basis": -0.4675,
+          "cash": 4.1,
           "delivery_end": "2026-12-31",
           "delivery_label": "Dec 2026",
           "delivery_start": "2026-12-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
-          "basis": -0.4475,
-          "cash": 4.12,
+          "basis": -0.4175,
+          "cash": 4.15,
           "delivery_end": "2027-01-31",
           "delivery_label": "Jan 2027",
           "delivery_start": "2027-01-01",
@@ -28598,8 +28598,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.4275,
-          "cash": 4.14,
+          "basis": -0.4075,
+          "cash": 4.16,
           "delivery_end": "2027-02-28",
           "delivery_label": "Feb 2027",
           "delivery_start": "2027-02-01",
@@ -28609,8 +28609,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.3975,
-          "cash": 4.17,
+          "basis": -0.3775,
+          "cash": 4.19,
           "delivery_end": "2027-03-31",
           "delivery_label": "Mar 2027",
           "delivery_start": "2027-03-01",
@@ -28620,8 +28620,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.4575,
-          "cash": 4.21,
+          "basis": -0.4375,
+          "cash": 4.23,
           "delivery_end": "2027-04-30",
           "delivery_label": "Apr 2027",
           "delivery_start": "2027-04-01",
@@ -28631,8 +28631,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.4275,
-          "cash": 4.24,
+          "basis": -0.3975,
+          "cash": 4.27,
           "delivery_end": "2027-05-31",
           "delivery_label": "May 2027",
           "delivery_start": "2027-05-01",
@@ -28653,8 +28653,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.76,
-          "cash": 11.85,
+          "basis": -0.77,
+          "cash": 11.84,
           "delivery_end": "2026-11-30",
           "delivery_label": "Nov 2026",
           "delivery_start": "2026-11-01",
@@ -28664,8 +28664,8 @@
           "grain": "soybeans"
         },
         {
-          "basis": -0.76,
-          "cash": 11.85,
+          "basis": -0.77,
+          "cash": 11.84,
           "delivery_end": "2026-12-31",
           "delivery_label": "Dec 2026",
           "delivery_start": "2026-12-01",
@@ -28697,8 +28697,8 @@
           "grain": "soybeans"
         },
         {
-          "basis": -0.685,
-          "cash": 11.94,
+          "basis": -0.705,
+          "cash": 11.92,
           "delivery_end": "2027-03-31",
           "delivery_label": "Mar 2027",
           "delivery_start": "2027-03-01",
@@ -28724,28 +28724,28 @@
       "source_name": "Barnes Cty"
     },
     "key-coop-gilbert-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
-          "basis": -0.305,
-          "cash": 4.1,
+          "basis": -0.4475,
+          "cash": 4.12,
           "delivery_end": "2026-11-30",
           "delivery_label": "Nov 2026",
           "delivery_start": "2026-11-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
-          "basis": -0.305,
-          "cash": 4.1,
+          "basis": -0.4475,
+          "cash": 4.12,
           "delivery_end": "2026-12-31",
           "delivery_label": "Dec 2026",
           "delivery_start": "2026-12-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
@@ -28760,8 +28760,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.3675,
-          "cash": 4.2,
+          "basis": -0.3575,
+          "cash": 4.21,
           "delivery_end": "2027-02-28",
           "delivery_label": "Feb 2027",
           "delivery_start": "2027-02-01",
@@ -28771,8 +28771,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.3375,
-          "cash": 4.23,
+          "basis": -0.3275,
+          "cash": 4.24,
           "delivery_end": "2027-03-31",
           "delivery_label": "Mar 2027",
           "delivery_start": "2027-03-01",
@@ -28782,8 +28782,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.3975,
-          "cash": 4.27,
+          "basis": -0.3875,
+          "cash": 4.28,
           "delivery_end": "2027-04-30",
           "delivery_label": "Apr 2027",
           "delivery_start": "2027-04-01",
@@ -28793,8 +28793,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.3875,
-          "cash": 4.28,
+          "basis": -0.3575,
+          "cash": 4.31,
           "delivery_end": "2027-05-31",
           "delivery_label": "May 2027",
           "delivery_start": "2027-05-01",
@@ -28886,28 +28886,28 @@
       "source_name": "Gilbert"
     },
     "key-coop-grinnell-elevator-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
-          "basis": -0.295,
+          "basis": -0.4575,
           "cash": 4.11,
           "delivery_end": "2026-11-30",
           "delivery_label": "Nov 2026",
           "delivery_start": "2026-11-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
-          "basis": -0.295,
+          "basis": -0.4575,
           "cash": 4.11,
           "delivery_end": "2026-12-31",
           "delivery_label": "Dec 2026",
           "delivery_start": "2026-12-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
@@ -28922,8 +28922,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.3875,
-          "cash": 4.18,
+          "basis": -0.3675,
+          "cash": 4.2,
           "delivery_end": "2027-02-28",
           "delivery_label": "Feb 2027",
           "delivery_start": "2027-02-01",
@@ -28933,8 +28933,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.3575,
-          "cash": 4.21,
+          "basis": -0.3375,
+          "cash": 4.23,
           "delivery_end": "2027-03-31",
           "delivery_label": "Mar 2027",
           "delivery_start": "2027-03-01",
@@ -28944,8 +28944,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.4175,
-          "cash": 4.25,
+          "basis": -0.3975,
+          "cash": 4.27,
           "delivery_end": "2027-04-30",
           "delivery_label": "Apr 2027",
           "delivery_start": "2027-04-01",
@@ -28955,8 +28955,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.3875,
-          "cash": 4.28,
+          "basis": -0.3575,
+          "cash": 4.31,
           "delivery_end": "2027-05-31",
           "delivery_label": "May 2027",
           "delivery_start": "2027-05-01",
@@ -28977,8 +28977,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.75,
-          "cash": 11.86,
+          "basis": -0.74,
+          "cash": 11.87,
           "delivery_end": "2026-11-30",
           "delivery_label": "Nov 2026",
           "delivery_start": "2026-11-01",
@@ -28988,8 +28988,8 @@
           "grain": "soybeans"
         },
         {
-          "basis": -0.75,
-          "cash": 11.86,
+          "basis": -0.74,
+          "cash": 11.87,
           "delivery_end": "2026-12-31",
           "delivery_label": "Dec 2026",
           "delivery_start": "2026-12-01",
@@ -28999,8 +28999,8 @@
           "grain": "soybeans"
         },
         {
-          "basis": -0.7,
-          "cash": 11.91,
+          "basis": -0.71,
+          "cash": 11.9,
           "delivery_end": "2027-01-31",
           "delivery_label": "Jan 2027",
           "delivery_start": "2027-01-01",
@@ -29010,8 +29010,8 @@
           "grain": "soybeans"
         },
         {
-          "basis": -0.695,
-          "cash": 11.93,
+          "basis": -0.705,
+          "cash": 11.92,
           "delivery_end": "2027-02-28",
           "delivery_label": "Feb 2027",
           "delivery_start": "2027-02-01",
@@ -29021,8 +29021,8 @@
           "grain": "soybeans"
         },
         {
-          "basis": -0.625,
-          "cash": 12.0,
+          "basis": -0.665,
+          "cash": 11.96,
           "delivery_end": "2027-03-31",
           "delivery_label": "Mar 2027",
           "delivery_start": "2027-03-01",
@@ -29048,28 +29048,28 @@
       "source_name": "Grinnell"
     },
     "key-coop-grinnell-feed-mill-ia": {
-      "as_of": "2026-11-30T15:10:36Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
-          "basis": -0.255,
+          "basis": -0.4175,
           "cash": 4.15,
           "delivery_end": "2026-11-30",
           "delivery_label": "Nov 2026",
           "delivery_start": "2026-11-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
-          "basis": -0.255,
+          "basis": -0.4175,
           "cash": 4.15,
           "delivery_end": "2026-12-31",
           "delivery_label": "Dec 2026",
           "delivery_start": "2026-12-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
@@ -29084,8 +29084,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.3475,
-          "cash": 4.22,
+          "basis": -0.3275,
+          "cash": 4.24,
           "delivery_end": "2027-02-28",
           "delivery_label": "Feb 2027",
           "delivery_start": "2027-02-01",
@@ -29095,8 +29095,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.3175,
-          "cash": 4.25,
+          "basis": -0.2975,
+          "cash": 4.27,
           "delivery_end": "2027-03-31",
           "delivery_label": "Mar 2027",
           "delivery_start": "2027-03-01",
@@ -29106,8 +29106,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.3775,
-          "cash": 4.29,
+          "basis": -0.3575,
+          "cash": 4.31,
           "delivery_end": "2027-04-30",
           "delivery_label": "Apr 2027",
           "delivery_start": "2027-04-01",
@@ -29117,8 +29117,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.3475,
-          "cash": 4.32,
+          "basis": -0.3175,
+          "cash": 4.35,
           "delivery_end": "2027-05-31",
           "delivery_label": "May 2027",
           "delivery_start": "2027-05-01",
@@ -29144,28 +29144,28 @@
       "source_name": "Grin Mill"
     },
     "key-coop-kelley-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
-          "basis": -0.295,
-          "cash": 4.11,
+          "basis": -0.4475,
+          "cash": 4.12,
           "delivery_end": "2026-11-30",
           "delivery_label": "Nov 2026",
           "delivery_start": "2026-11-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
-          "basis": -0.295,
-          "cash": 4.11,
+          "basis": -0.4475,
+          "cash": 4.12,
           "delivery_end": "2026-12-31",
           "delivery_label": "Dec 2026",
           "delivery_start": "2026-12-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
@@ -29213,8 +29213,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.3875,
-          "cash": 4.28,
+          "basis": -0.3775,
+          "cash": 4.29,
           "delivery_end": "2027-05-31",
           "delivery_label": "May 2027",
           "delivery_start": "2027-05-01",
@@ -29306,28 +29306,28 @@
       "source_name": "Kelley"
     },
     "key-coop-legrand-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
-          "basis": -0.335,
-          "cash": 4.07,
+          "basis": -0.4775,
+          "cash": 4.09,
           "delivery_end": "2026-11-30",
           "delivery_label": "Nov 2026",
           "delivery_start": "2026-11-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
-          "basis": -0.335,
-          "cash": 4.07,
+          "basis": -0.4775,
+          "cash": 4.09,
           "delivery_end": "2026-12-31",
           "delivery_label": "Dec 2026",
           "delivery_start": "2026-12-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
@@ -29375,8 +29375,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.3975,
-          "cash": 4.27,
+          "basis": -0.3875,
+          "cash": 4.28,
           "delivery_end": "2027-05-31",
           "delivery_label": "May 2027",
           "delivery_start": "2027-05-01",
@@ -29408,8 +29408,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.72,
-          "cash": 11.89,
+          "basis": -0.74,
+          "cash": 11.87,
           "delivery_end": "2026-11-30",
           "delivery_label": "Nov 2026",
           "delivery_start": "2026-11-01",
@@ -29419,8 +29419,8 @@
           "grain": "soybeans"
         },
         {
-          "basis": -0.72,
-          "cash": 11.89,
+          "basis": -0.74,
+          "cash": 11.87,
           "delivery_end": "2026-12-31",
           "delivery_label": "Dec 2026",
           "delivery_start": "2026-12-01",
@@ -29452,8 +29452,8 @@
           "grain": "soybeans"
         },
         {
-          "basis": -0.625,
-          "cash": 12.0,
+          "basis": -0.655,
+          "cash": 11.97,
           "delivery_end": "2027-03-31",
           "delivery_label": "Mar 2027",
           "delivery_start": "2027-03-01",
@@ -29479,33 +29479,33 @@
       "source_name": "LeGrand"
     },
     "key-coop-nevada-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
-          "basis": -0.245,
-          "cash": 4.16,
+          "basis": -0.3975,
+          "cash": 4.17,
           "delivery_end": "2026-11-30",
           "delivery_label": "Nov 2026",
           "delivery_start": "2026-11-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
-          "basis": -0.245,
-          "cash": 4.16,
+          "basis": -0.3975,
+          "cash": 4.17,
           "delivery_end": "2026-12-31",
           "delivery_label": "Dec 2026",
           "delivery_start": "2026-12-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
-          "basis": -0.3375,
-          "cash": 4.23,
+          "basis": -0.3475,
+          "cash": 4.22,
           "delivery_end": "2027-01-31",
           "delivery_label": "Jan 2027",
           "delivery_start": "2027-01-01",
@@ -29548,8 +29548,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.3275,
-          "cash": 4.34,
+          "basis": -0.3175,
+          "cash": 4.35,
           "delivery_end": "2027-05-31",
           "delivery_label": "May 2027",
           "delivery_start": "2027-05-01",
@@ -29641,33 +29641,33 @@
       "source_name": "Nevada"
     },
     "key-coop-new-sharon-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
-          "basis": -0.315,
-          "cash": 4.09,
+          "basis": -0.4475,
+          "cash": 4.12,
           "delivery_end": "2026-11-30",
           "delivery_label": "Nov 2026",
           "delivery_start": "2026-11-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
-          "basis": -0.315,
-          "cash": 4.09,
+          "basis": -0.4475,
+          "cash": 4.12,
           "delivery_end": "2026-12-31",
           "delivery_label": "Dec 2026",
           "delivery_start": "2026-12-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
-          "basis": -0.4375,
-          "cash": 4.13,
+          "basis": -0.3975,
+          "cash": 4.17,
           "delivery_end": "2027-01-31",
           "delivery_label": "Jan 2027",
           "delivery_start": "2027-01-01",
@@ -29677,8 +29677,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.4175,
-          "cash": 4.15,
+          "basis": -0.3975,
+          "cash": 4.17,
           "delivery_end": "2027-02-28",
           "delivery_label": "Feb 2027",
           "delivery_start": "2027-02-01",
@@ -29688,8 +29688,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.3875,
-          "cash": 4.18,
+          "basis": -0.3675,
+          "cash": 4.2,
           "delivery_end": "2027-03-31",
           "delivery_label": "Mar 2027",
           "delivery_start": "2027-03-01",
@@ -29699,8 +29699,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.4475,
-          "cash": 4.22,
+          "basis": -0.4275,
+          "cash": 4.24,
           "delivery_end": "2027-04-30",
           "delivery_label": "Apr 2027",
           "delivery_start": "2027-04-01",
@@ -29710,8 +29710,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.4175,
-          "cash": 4.25,
+          "basis": -0.3875,
+          "cash": 4.28,
           "delivery_end": "2027-05-31",
           "delivery_label": "May 2027",
           "delivery_start": "2027-05-01",
@@ -29732,8 +29732,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.77,
-          "cash": 11.84,
+          "basis": -0.76,
+          "cash": 11.85,
           "delivery_end": "2026-11-30",
           "delivery_label": "Nov 2026",
           "delivery_start": "2026-11-01",
@@ -29743,8 +29743,8 @@
           "grain": "soybeans"
         },
         {
-          "basis": -0.77,
-          "cash": 11.84,
+          "basis": -0.76,
+          "cash": 11.85,
           "delivery_end": "2026-12-31",
           "delivery_label": "Dec 2026",
           "delivery_start": "2026-12-01",
@@ -29754,8 +29754,8 @@
           "grain": "soybeans"
         },
         {
-          "basis": -0.76,
-          "cash": 11.85,
+          "basis": -0.74,
+          "cash": 11.87,
           "delivery_end": "2027-01-31",
           "delivery_label": "Jan 2027",
           "delivery_start": "2027-01-01",
@@ -29765,8 +29765,8 @@
           "grain": "soybeans"
         },
         {
-          "basis": -0.755,
-          "cash": 11.87,
+          "basis": -0.735,
+          "cash": 11.89,
           "delivery_end": "2027-02-28",
           "delivery_label": "Feb 2027",
           "delivery_start": "2027-02-01",
@@ -29803,28 +29803,28 @@
       "source_name": "New Sharon"
     },
     "key-coop-newton-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
-          "basis": -0.325,
-          "cash": 4.08,
+          "basis": -0.4675,
+          "cash": 4.1,
           "delivery_end": "2026-11-30",
           "delivery_label": "Nov 2026",
           "delivery_start": "2026-11-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
-          "basis": -0.325,
-          "cash": 4.08,
+          "basis": -0.4675,
+          "cash": 4.1,
           "delivery_end": "2026-12-31",
           "delivery_label": "Dec 2026",
           "delivery_start": "2026-12-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
@@ -29850,8 +29850,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.3675,
-          "cash": 4.2,
+          "basis": -0.3575,
+          "cash": 4.21,
           "delivery_end": "2027-03-31",
           "delivery_label": "Mar 2027",
           "delivery_start": "2027-03-01",
@@ -29861,8 +29861,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.4375,
-          "cash": 4.23,
+          "basis": -0.4275,
+          "cash": 4.24,
           "delivery_end": "2027-04-30",
           "delivery_label": "Apr 2027",
           "delivery_start": "2027-04-01",
@@ -29872,8 +29872,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.4075,
-          "cash": 4.26,
+          "basis": -0.3875,
+          "cash": 4.28,
           "delivery_end": "2027-05-31",
           "delivery_label": "May 2027",
           "delivery_start": "2027-05-01",
@@ -29938,8 +29938,8 @@
           "grain": "soybeans"
         },
         {
-          "basis": -0.625,
-          "cash": 12.0,
+          "basis": -0.655,
+          "cash": 11.97,
           "delivery_end": "2027-03-31",
           "delivery_label": "Mar 2027",
           "delivery_start": "2027-03-01",
@@ -29965,28 +29965,28 @@
       "source_name": "Newton"
     },
     "key-coop-newton-rail-center-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
-          "basis": -0.295,
-          "cash": 4.11,
+          "basis": -0.4375,
+          "cash": 4.13,
           "delivery_end": "2026-11-30",
           "delivery_label": "Nov 2026",
           "delivery_start": "2026-11-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
-          "basis": -0.295,
-          "cash": 4.11,
+          "basis": -0.4375,
+          "cash": 4.13,
           "delivery_end": "2026-12-31",
           "delivery_label": "Dec 2026",
           "delivery_start": "2026-12-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
@@ -30012,8 +30012,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.3375,
-          "cash": 4.23,
+          "basis": -0.3275,
+          "cash": 4.24,
           "delivery_end": "2027-03-31",
           "delivery_label": "Mar 2027",
           "delivery_start": "2027-03-01",
@@ -30023,8 +30023,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.4075,
-          "cash": 4.26,
+          "basis": -0.3875,
+          "cash": 4.28,
           "delivery_end": "2027-04-30",
           "delivery_label": "Apr 2027",
           "delivery_start": "2027-04-01",
@@ -30034,8 +30034,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.3775,
-          "cash": 4.29,
+          "basis": -0.3475,
+          "cash": 4.32,
           "delivery_end": "2027-05-31",
           "delivery_label": "May 2027",
           "delivery_start": "2027-05-01",
@@ -30100,8 +30100,8 @@
           "grain": "soybeans"
         },
         {
-          "basis": -0.595,
-          "cash": 12.03,
+          "basis": -0.625,
+          "cash": 12.0,
           "delivery_end": "2027-03-31",
           "delivery_label": "Mar 2027",
           "delivery_start": "2027-03-01",
@@ -30127,33 +30127,33 @@
       "source_name": "NewtonRail"
     },
     "key-coop-st-anthony-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
-          "basis": -0.295,
-          "cash": 4.11,
+          "basis": -0.4375,
+          "cash": 4.13,
           "delivery_end": "2026-11-30",
           "delivery_label": "Nov 2026",
           "delivery_start": "2026-11-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
-          "basis": -0.295,
-          "cash": 4.11,
+          "basis": -0.4375,
+          "cash": 4.13,
           "delivery_end": "2026-12-31",
           "delivery_label": "Dec 2026",
           "delivery_start": "2026-12-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
-          "basis": -0.3975,
-          "cash": 4.17,
+          "basis": -0.3875,
+          "cash": 4.18,
           "delivery_end": "2027-01-31",
           "delivery_label": "Jan 2027",
           "delivery_start": "2027-01-01",
@@ -30174,8 +30174,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.3475,
-          "cash": 4.22,
+          "basis": -0.3275,
+          "cash": 4.24,
           "delivery_end": "2027-03-31",
           "delivery_label": "Mar 2027",
           "delivery_start": "2027-03-01",
@@ -30185,8 +30185,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.4075,
-          "cash": 4.26,
+          "basis": -0.3875,
+          "cash": 4.28,
           "delivery_end": "2027-04-30",
           "delivery_label": "Apr 2027",
           "delivery_start": "2027-04-01",
@@ -30196,8 +30196,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.4175,
-          "cash": 4.25,
+          "basis": -0.3575,
+          "cash": 4.31,
           "delivery_end": "2027-05-31",
           "delivery_label": "May 2027",
           "delivery_start": "2027-05-01",
@@ -30289,28 +30289,28 @@
       "source_name": "St Anthony"
     },
     "key-coop-story-city-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
-          "basis": -0.295,
-          "cash": 4.11,
+          "basis": -0.4375,
+          "cash": 4.13,
           "delivery_end": "2026-11-30",
           "delivery_label": "Nov 2026",
           "delivery_start": "2026-11-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
-          "basis": -0.295,
-          "cash": 4.11,
+          "basis": -0.4375,
+          "cash": 4.13,
           "delivery_end": "2026-12-31",
           "delivery_label": "Dec 2026",
           "delivery_start": "2026-12-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
@@ -30358,8 +30358,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.3775,
-          "cash": 4.29,
+          "basis": -0.3475,
+          "cash": 4.32,
           "delivery_end": "2027-05-31",
           "delivery_label": "May 2027",
           "delivery_start": "2027-05-01",
@@ -30462,33 +30462,33 @@
       "source_name": "Story City"
     },
     "key-coop-sully-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
-          "basis": -0.345,
-          "cash": 4.06,
+          "basis": -0.4775,
+          "cash": 4.09,
           "delivery_end": "2026-11-30",
           "delivery_label": "Nov 2026",
           "delivery_start": "2026-11-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
-          "basis": -0.345,
-          "cash": 4.06,
+          "basis": -0.4775,
+          "cash": 4.09,
           "delivery_end": "2026-12-31",
           "delivery_label": "Dec 2026",
           "delivery_start": "2026-12-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
-          "basis": -0.4175,
-          "cash": 4.15,
+          "basis": -0.4275,
+          "cash": 4.14,
           "delivery_end": "2027-01-31",
           "delivery_label": "Jan 2027",
           "delivery_start": "2027-01-01",
@@ -30531,8 +30531,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.3975,
-          "cash": 4.27,
+          "basis": -0.3875,
+          "cash": 4.28,
           "delivery_end": "2027-05-31",
           "delivery_label": "May 2027",
           "delivery_start": "2027-05-01",
@@ -30597,8 +30597,8 @@
           "grain": "soybeans"
         },
         {
-          "basis": -0.655,
-          "cash": 11.97,
+          "basis": -0.685,
+          "cash": 11.94,
           "delivery_end": "2027-03-31",
           "delivery_label": "Mar 2027",
           "delivery_start": "2027-03-01",
@@ -30624,33 +30624,33 @@
       "source_name": "Sully"
     },
     "key-coop-zearing-grain-site-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
-          "basis": -0.295,
-          "cash": 4.11,
+          "basis": -0.4375,
+          "cash": 4.13,
           "delivery_end": "2026-11-30",
           "delivery_label": "Nov 2026",
           "delivery_start": "2026-11-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
-          "basis": -0.295,
-          "cash": 4.11,
+          "basis": -0.4375,
+          "cash": 4.13,
           "delivery_end": "2026-12-31",
           "delivery_label": "Dec 2026",
           "delivery_start": "2026-12-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
-          "basis": -0.3975,
-          "cash": 4.17,
+          "basis": -0.3875,
+          "cash": 4.18,
           "delivery_end": "2027-01-31",
           "delivery_label": "Jan 2027",
           "delivery_start": "2027-01-01",
@@ -30671,8 +30671,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.3475,
-          "cash": 4.22,
+          "basis": -0.3275,
+          "cash": 4.24,
           "delivery_end": "2027-03-31",
           "delivery_label": "Mar 2027",
           "delivery_start": "2027-03-01",
@@ -30682,8 +30682,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.4075,
-          "cash": 4.26,
+          "basis": -0.3875,
+          "cash": 4.28,
           "delivery_end": "2027-04-30",
           "delivery_label": "Apr 2027",
           "delivery_start": "2027-04-01",
@@ -30693,8 +30693,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.4175,
-          "cash": 4.25,
+          "basis": -0.3575,
+          "cash": 4.31,
           "delivery_end": "2027-05-31",
           "delivery_label": "May 2027",
           "delivery_start": "2027-05-01",
@@ -30808,33 +30808,33 @@
       "source_name": "Zearing"
     },
     "key-coop-zearing-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
-          "basis": -0.295,
-          "cash": 4.11,
+          "basis": -0.4375,
+          "cash": 4.13,
           "delivery_end": "2026-11-30",
           "delivery_label": "Nov 2026",
           "delivery_start": "2026-11-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
-          "basis": -0.295,
-          "cash": 4.11,
+          "basis": -0.4375,
+          "cash": 4.13,
           "delivery_end": "2026-12-31",
           "delivery_label": "Dec 2026",
           "delivery_start": "2026-12-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
-          "basis": -0.3975,
-          "cash": 4.17,
+          "basis": -0.3875,
+          "cash": 4.18,
           "delivery_end": "2027-01-31",
           "delivery_label": "Jan 2027",
           "delivery_start": "2027-01-01",
@@ -30855,8 +30855,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.3475,
-          "cash": 4.22,
+          "basis": -0.3275,
+          "cash": 4.24,
           "delivery_end": "2027-03-31",
           "delivery_label": "Mar 2027",
           "delivery_start": "2027-03-01",
@@ -30866,8 +30866,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.4075,
-          "cash": 4.26,
+          "basis": -0.3875,
+          "cash": 4.28,
           "delivery_end": "2027-04-30",
           "delivery_label": "Apr 2027",
           "delivery_start": "2027-04-01",
@@ -30877,8 +30877,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.4175,
-          "cash": 4.25,
+          "basis": -0.3575,
+          "cash": 4.31,
           "delivery_end": "2027-05-31",
           "delivery_label": "May 2027",
           "delivery_start": "2027-05-01",
@@ -30992,33 +30992,33 @@
       "source_name": "Zearing"
     },
     "key-cooperative-roland-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
-          "basis": -0.295,
-          "cash": 4.11,
+          "basis": -0.4375,
+          "cash": 4.13,
           "delivery_end": "2026-11-30",
           "delivery_label": "Nov 2026",
           "delivery_start": "2026-11-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
-          "basis": -0.295,
-          "cash": 4.11,
+          "basis": -0.4375,
+          "cash": 4.13,
           "delivery_end": "2026-12-31",
           "delivery_label": "Dec 2026",
           "delivery_start": "2026-12-01",
-          "futures": 4.405,
+          "futures": 4.5675,
           "futures_change": -0.0625,
-          "futures_month": "CZ26",
+          "futures_month": "CH27",
           "grain": "corn"
         },
         {
-          "basis": -0.3975,
-          "cash": 4.17,
+          "basis": -0.3875,
+          "cash": 4.18,
           "delivery_end": "2027-01-31",
           "delivery_label": "Jan 2027",
           "delivery_start": "2027-01-01",
@@ -31028,8 +31028,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.3775,
-          "cash": 4.19,
+          "basis": -0.3575,
+          "cash": 4.21,
           "delivery_end": "2027-02-28",
           "delivery_label": "Feb 2027",
           "delivery_start": "2027-02-01",
@@ -31050,8 +31050,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.3975,
-          "cash": 4.27,
+          "basis": -0.3875,
+          "cash": 4.28,
           "delivery_end": "2027-04-30",
           "delivery_label": "Apr 2027",
           "delivery_start": "2027-04-01",
@@ -31061,8 +31061,8 @@
           "grain": "corn"
         },
         {
-          "basis": -0.3775,
-          "cash": 4.29,
+          "basis": -0.3575,
+          "cash": 4.31,
           "delivery_end": "2027-05-31",
           "delivery_label": "May 2027",
           "delivery_start": "2027-05-01",
@@ -31176,7 +31176,7 @@
       "source_name": "S-14"
     },
     "landus-adair": {
-      "as_of": "2026-11-30T21:03:00Z",
+      "as_of": "2026-11-30T21:34:00Z",
       "bids": [
         {
           "basis": -0.35,
@@ -31316,7 +31316,7 @@
       "source_name": "Adair"
     },
     "landus-aredale-seasonal": {
-      "as_of": "2026-11-30T21:03:00Z",
+      "as_of": "2026-11-30T21:34:00Z",
       "bids": [
         {
           "basis": -0.45,
@@ -31456,7 +31456,7 @@
       "source_name": "Aredale"
     },
     "landus-atlantic-grain": {
-      "as_of": "2026-11-30T21:03:00Z",
+      "as_of": "2026-11-30T21:34:00Z",
       "bids": [
         {
           "basis": -0.4,
@@ -31596,7 +31596,7 @@
       "source_name": "Atlantic"
     },
     "landus-bayard": {
-      "as_of": "2026-11-30T21:03:00Z",
+      "as_of": "2026-11-30T21:34:00Z",
       "bids": [
         {
           "basis": -0.35,
@@ -31736,7 +31736,7 @@
       "source_name": "Bayard"
     },
     "landus-beaver": {
-      "as_of": "2026-11-30T21:03:00Z",
+      "as_of": "2026-11-30T21:34:00Z",
       "bids": [
         {
           "basis": -0.43,
@@ -31876,7 +31876,7 @@
       "source_name": "Beaver"
     },
     "landus-boone": {
-      "as_of": "2026-11-30T21:03:00Z",
+      "as_of": "2026-11-30T21:34:00Z",
       "bids": [
         {
           "basis": -0.35,
@@ -32016,7 +32016,7 @@
       "source_name": "Boone"
     },
     "landus-boxholm": {
-      "as_of": "2026-11-30T21:04:00Z",
+      "as_of": "2026-11-30T21:34:00Z",
       "bids": [
         {
           "basis": -0.68,
@@ -32090,7 +32090,7 @@
       "source_name": "Boxholm"
     },
     "landus-bradford": {
-      "as_of": "2026-11-30T21:04:00Z",
+      "as_of": "2026-11-30T21:34:00Z",
       "bids": [
         {
           "basis": -0.35,
@@ -32230,7 +32230,7 @@
       "source_name": "Bradford"
     },
     "landus-bricelyn-seasonal": {
-      "as_of": "2026-11-30T21:04:00Z",
+      "as_of": "2026-11-30T21:34:00Z",
       "bids": [
         {
           "basis": -0.48,
@@ -32370,7 +32370,7 @@
       "source_name": "Bricelyn"
     },
     "landus-casey-seasonal": {
-      "as_of": "2026-11-30T21:04:00Z",
+      "as_of": "2026-11-30T21:34:00Z",
       "bids": [
         {
           "basis": -0.4,
@@ -32510,7 +32510,7 @@
       "source_name": "Casey"
     },
     "landus-churdan-seasonal": {
-      "as_of": "2026-11-30T21:04:00Z",
+      "as_of": "2026-11-30T21:34:00Z",
       "bids": [
         {
           "basis": -0.63,
@@ -32584,7 +32584,7 @@
       "source_name": "Churdan"
     },
     "landus-collins": {
-      "as_of": "2026-11-30T21:04:00Z",
+      "as_of": "2026-11-30T21:34:00Z",
       "bids": [
         {
           "basis": -0.36,
@@ -32724,7 +32724,7 @@
       "source_name": "Collins"
     },
     "landus-conrad-seasonal": {
-      "as_of": "2026-11-30T21:04:00Z",
+      "as_of": "2026-11-30T21:34:00Z",
       "bids": [
         {
           "basis": -0.4,
@@ -32864,7 +32864,7 @@
       "source_name": "Conrad"
     },
     "landus-coop": {
-      "as_of": "2026-11-30T21:04:00Z",
+      "as_of": "2026-11-30T21:34:00Z",
       "bids": [
         {
           "basis": -0.38,
@@ -33004,7 +33004,7 @@
       "source_name": "Britt"
     },
     "landus-cooperative-boone-ia": {
-      "as_of": "2026-11-30T21:03:00Z",
+      "as_of": "2026-11-30T21:34:00Z",
       "bids": [
         {
           "basis": -0.35,
@@ -33144,7 +33144,7 @@
       "source_name": "Boone"
     },
     "landus-cooperative-grant-ia-approx": {
-      "as_of": "2026-11-30T21:04:00Z",
+      "as_of": "2026-11-30T21:35:00Z",
       "bids": [
         {
           "basis": -0.4,
@@ -33284,7 +33284,7 @@
       "source_name": "Grant"
     },
     "landus-cooperative-plainfield-ia": {
-      "as_of": "2026-11-30T21:05:00Z",
+      "as_of": "2026-11-30T21:36:00Z",
       "bids": [
         {
           "basis": -0.43,
@@ -33424,7 +33424,7 @@
       "source_name": "Plainfield"
     },
     "landus-dawson-will-call": {
-      "as_of": "2026-11-30T21:04:00Z",
+      "as_of": "2026-11-30T21:34:00Z",
       "bids": [
         {
           "basis": -0.4,
@@ -33564,7 +33564,7 @@
       "source_name": "Dawson"
     },
     "landus-early": {
-      "as_of": "2026-11-30T21:04:00Z",
+      "as_of": "2026-11-30T21:35:00Z",
       "bids": [
         {
           "basis": -0.36,
@@ -33704,7 +33704,7 @@
       "source_name": "Early"
     },
     "landus-farnhamville": {
-      "as_of": "2026-11-30T21:04:00Z",
+      "as_of": "2026-11-30T21:35:00Z",
       "bids": [
         {
           "basis": -0.38,
@@ -33844,7 +33844,7 @@
       "source_name": "Farnhamville"
     },
     "landus-gowrie": {
-      "as_of": "2026-11-30T21:04:00Z",
+      "as_of": "2026-11-30T21:35:00Z",
       "bids": [
         {
           "basis": -0.38,
@@ -33984,7 +33984,7 @@
       "source_name": "Gowrie"
     },
     "landus-grant": {
-      "as_of": "2026-11-30T21:04:00Z",
+      "as_of": "2026-11-30T21:35:00Z",
       "bids": [
         {
           "basis": -0.4,
@@ -34124,7 +34124,7 @@
       "source_name": "Grant"
     },
     "landus-greene": {
-      "as_of": "2026-11-30T21:04:00Z",
+      "as_of": "2026-11-30T21:35:00Z",
       "bids": [
         {
           "basis": -0.4,
@@ -34264,7 +34264,7 @@
       "source_name": "Greene"
     },
     "landus-hamlin": {
-      "as_of": "2026-11-30T21:04:00Z",
+      "as_of": "2026-11-30T21:35:00Z",
       "bids": [
         {
           "basis": -0.25,
@@ -34404,7 +34404,7 @@
       "source_name": "Hamlin"
     },
     "landus-ida-grove": {
-      "as_of": "2026-11-30T21:04:00Z",
+      "as_of": "2026-11-30T21:35:00Z",
       "bids": [
         {
           "basis": -0.3,
@@ -34544,7 +34544,7 @@
       "source_name": "Ida Grove"
     },
     "landus-jefferson": {
-      "as_of": "2026-11-30T21:04:00Z",
+      "as_of": "2026-11-30T21:35:00Z",
       "bids": [
         {
           "basis": -0.38,
@@ -34684,7 +34684,7 @@
       "source_name": "Jefferson"
     },
     "landus-lake-city-seasonal": {
-      "as_of": "2026-11-30T21:05:00Z",
+      "as_of": "2026-11-30T21:35:00Z",
       "bids": [
         {
           "basis": -0.43,
@@ -34824,7 +34824,7 @@
       "source_name": "Lake City"
     },
     "landus-latimer": {
-      "as_of": "2026-11-30T21:05:00Z",
+      "as_of": "2026-11-30T21:35:00Z",
       "bids": [
         {
           "basis": -0.42,
@@ -34964,7 +34964,7 @@
       "source_name": "Latimer"
     },
     "landus-manilla": {
-      "as_of": "2026-11-30T21:05:00Z",
+      "as_of": "2026-11-30T21:35:00Z",
       "bids": [
         {
           "basis": -0.42,
@@ -35104,7 +35104,7 @@
       "source_name": "Manilla"
     },
     "landus-mcleansboro": {
-      "as_of": "2026-11-30T21:05:00Z",
+      "as_of": "2026-11-30T21:35:00Z",
       "bids": [
         {
           "basis": 0.01,
@@ -35244,7 +35244,7 @@
       "source_name": "Mcleansboro"
     },
     "landus-mitchellville": {
-      "as_of": "2026-11-30T21:05:00Z",
+      "as_of": "2026-11-30T21:35:00Z",
       "bids": [
         {
           "basis": -0.32,
@@ -35384,7 +35384,7 @@
       "source_name": "Mitchellville"
     },
     "landus-new-hartford": {
-      "as_of": "2026-11-30T21:05:00Z",
+      "as_of": "2026-11-30T21:35:00Z",
       "bids": [
         {
           "basis": -0.4,
@@ -35524,7 +35524,7 @@
       "source_name": "New Hartford"
     },
     "landus-newell": {
-      "as_of": "2026-11-30T21:05:00Z",
+      "as_of": "2026-11-30T21:35:00Z",
       "bids": [
         {
           "basis": -0.4,
@@ -35664,7 +35664,7 @@
       "source_name": "Newell"
     },
     "landus-odebolt": {
-      "as_of": "2026-11-30T21:05:00Z",
+      "as_of": "2026-11-30T21:35:00Z",
       "bids": [
         {
           "basis": -0.36,
@@ -35804,7 +35804,7 @@
       "source_name": "Odebolt"
     },
     "landus-packard": {
-      "as_of": "2026-11-30T21:05:00Z",
+      "as_of": "2026-11-30T21:35:00Z",
       "bids": [
         {
           "basis": -0.4,
@@ -35944,7 +35944,7 @@
       "source_name": "Packard"
     },
     "landus-panora-will-call": {
-      "as_of": "2026-11-30T21:05:00Z",
+      "as_of": "2026-11-30T21:36:00Z",
       "bids": [
         {
           "basis": -0.4,
@@ -36084,7 +36084,7 @@
       "source_name": "Panora"
     },
     "landus-pleasant-hill": {
-      "as_of": "2026-11-30T21:05:00Z",
+      "as_of": "2026-11-30T21:36:00Z",
       "bids": [
         {
           "basis": -0.35,
@@ -36158,7 +36158,7 @@
       "source_name": "Pleasant Hill"
     },
     "landus-rake": {
-      "as_of": "2026-11-30T21:05:00Z",
+      "as_of": "2026-11-30T21:36:00Z",
       "bids": [
         {
           "basis": -0.38,
@@ -36298,7 +36298,7 @@
       "source_name": "Rake"
     },
     "landus-ralston-soyplus": {
-      "as_of": "2026-11-30T21:05:00Z",
+      "as_of": "2026-11-30T21:36:00Z",
       "bids": [
         {
           "basis": -0.5,
@@ -36372,7 +36372,7 @@
       "source_name": "Ralston"
     },
     "landus-rippey-will-call": {
-      "as_of": "2026-11-30T21:05:00Z",
+      "as_of": "2026-11-30T21:36:00Z",
       "bids": [
         {
           "basis": -0.4,
@@ -36512,7 +36512,7 @@
       "source_name": "Rippey"
     },
     "landus-rockwell-city": {
-      "as_of": "2026-11-30T21:05:00Z",
+      "as_of": "2026-11-30T21:36:00Z",
       "bids": [
         {
           "basis": -0.43,
@@ -36652,7 +36652,7 @@
       "source_name": "Rockwell City"
     },
     "landus-rushville": {
-      "as_of": "2026-11-30T21:05:00Z",
+      "as_of": "2026-11-30T21:36:00Z",
       "bids": [
         {
           "basis": 0.07,
@@ -36792,7 +36792,7 @@
       "source_name": "Rushville"
     },
     "landus-somers-seasonal": {
-      "as_of": "2026-11-30T21:05:00Z",
+      "as_of": "2026-11-30T21:36:00Z",
       "bids": [
         {
           "basis": -0.45,
@@ -36932,7 +36932,7 @@
       "source_name": "Somers"
     },
     "landus-sulphur-springs": {
-      "as_of": "2026-11-30T21:05:00Z",
+      "as_of": "2026-11-30T21:36:00Z",
       "bids": [
         {
           "basis": -0.4,
@@ -37072,7 +37072,7 @@
       "source_name": "Sulphur Springs"
     },
     "landus-templeton": {
-      "as_of": "2026-11-30T21:05:00Z",
+      "as_of": "2026-11-30T21:36:00Z",
       "bids": [
         {
           "basis": -0.35,
@@ -37212,7 +37212,7 @@
       "source_name": "Templeton"
     },
     "landus-ulmer": {
-      "as_of": "2026-11-30T21:05:00Z",
+      "as_of": "2026-11-30T21:36:00Z",
       "bids": [
         {
           "basis": -0.43,
@@ -37352,7 +37352,7 @@
       "source_name": "Ulmer"
     },
     "landus-wellsburg": {
-      "as_of": "2026-11-30T21:06:00Z",
+      "as_of": "2026-11-30T21:36:00Z",
       "bids": [
         {
           "basis": -0.4,
@@ -37492,7 +37492,7 @@
       "source_name": "Wellsburg"
     },
     "landus-yale-will-call": {
-      "as_of": "2026-11-30T21:06:00Z",
+      "as_of": "2026-11-30T21:36:00Z",
       "bids": [
         {
           "basis": -0.37,
@@ -37632,7 +37632,7 @@
       "source_name": "Yale"
     },
     "landus-yetter": {
-      "as_of": "2026-11-30T21:06:00Z",
+      "as_of": "2026-11-30T21:36:00Z",
       "bids": [
         {
           "basis": -0.43,
@@ -37772,7 +37772,7 @@
       "source_name": "Yetter"
     },
     "little-sioux-corn-processors-marcus-ethanol": {
-      "as_of": "2026-11-30T21:17:47Z",
+      "as_of": "2026-11-30T21:47:45Z",
       "bids": [
         {
           "basis": -0.3,
@@ -38000,7 +38000,7 @@
       "source_name": "Little Sioux Corn Processors"
     },
     "lucerne-feed-mill": {
-      "as_of": "2026-11-30T21:17:37Z",
+      "as_of": "2026-11-30T21:47:35Z",
       "bids": [
         {
           "basis": -0.1,
@@ -38026,7 +38026,7 @@
       "source_name": "Lucerne"
     },
     "meadowland-farmers-coop-lamberton-mn": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.6475,
@@ -38188,7 +38188,7 @@
       "source_name": "Meadowland"
     },
     "meadowland-farmers-coop-wabasso-mn": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.6475,
@@ -38350,7 +38350,7 @@
       "source_name": "Meadowland"
     },
     "meadowland-farmers-coop-walnut-grove-mn": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.6475,
@@ -38512,7 +38512,7 @@
       "source_name": "Meadowland"
     },
     "mid-iowa-milling-edgewood-feed-mill": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.2975,
@@ -38586,7 +38586,7 @@
       "source_name": "EDGEWOOD"
     },
     "mid-iowa-milling-mid-state-milling-state-center": {
-      "as_of": "2026-11-30T15:03:44Z",
+      "as_of": "2026-11-30T15:34:30Z",
       "bids": [
         {
           "basis": -0.2475,
@@ -38627,7 +38627,7 @@
       "source_name": "STATE CENTER"
     },
     "mid-missouri-energy-malta-bend-ethanol": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": 0.0025,
@@ -38745,7 +38745,7 @@
       "source_name": "Mid-Missouri Energy, LLC"
     },
     "montrose-grain-supply-mo": {
-      "as_of": "2026-11-30T15:06:31Z",
+      "as_of": "2026-11-30T15:37:21Z",
       "bids": [
         {
           "basis": 0.005,
@@ -38775,7 +38775,7 @@
       "source_name": "Montrose"
     },
     "murphy-brown-nevada-mo-smithfield": {
-      "as_of": "2026-11-30T21:17:37Z",
+      "as_of": "2026-11-30T21:47:35Z",
       "bids": [
         {
           "basis": 0.25,
@@ -38792,7 +38792,7 @@
       "source_name": "Nevada"
     },
     "new-coop-afton": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.3975,
@@ -38920,7 +38920,7 @@
       "source_name": "Afton"
     },
     "new-coop-algona": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4675,
@@ -39048,7 +39048,7 @@
       "source_name": "Algona"
     },
     "new-coop-anita": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4475,
@@ -39176,7 +39176,7 @@
       "source_name": "Anita"
     },
     "new-coop-anthon": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4775,
@@ -39304,7 +39304,7 @@
       "source_name": "Anthon"
     },
     "new-coop-badger": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.3975,
@@ -39432,7 +39432,7 @@
       "source_name": "Badger"
     },
     "new-coop-barnum": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.3975,
@@ -39560,7 +39560,7 @@
       "source_name": "Barnum"
     },
     "new-coop-belmond": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4475,
@@ -39688,7 +39688,7 @@
       "source_name": "Belmond"
     },
     "new-coop-blairsburg": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4475,
@@ -39816,7 +39816,7 @@
       "source_name": "Blairsburg"
     },
     "new-coop-blencoe": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4775,
@@ -39944,7 +39944,7 @@
       "source_name": "Blencoe"
     },
     "new-coop-blencoe-barge-site": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4775,
@@ -40072,7 +40072,7 @@
       "source_name": "Blencoe"
     },
     "new-coop-bode": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4675,
@@ -40200,7 +40200,7 @@
       "source_name": "Bode"
     },
     "new-coop-britt": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4675,
@@ -40328,7 +40328,7 @@
       "source_name": "Britt"
     },
     "new-coop-cainsville": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.5175,
@@ -40456,7 +40456,7 @@
       "source_name": "Cainsville"
     },
     "new-coop-chariton": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4475,
@@ -40584,7 +40584,7 @@
       "source_name": "Chariton"
     },
     "new-coop-churdan": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.3975,
@@ -40712,7 +40712,7 @@
       "source_name": "Churdan"
     },
     "new-coop-clare": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.3975,
@@ -40840,7 +40840,7 @@
       "source_name": "Clare"
     },
     "new-coop-clearfield": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4475,
@@ -40968,7 +40968,7 @@
       "source_name": "Clearfield"
     },
     "new-coop-cooper": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.3975,
@@ -41096,7 +41096,7 @@
       "source_name": "Cooper"
     },
     "new-coop-correctionville": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4775,
@@ -41224,7 +41224,7 @@
       "source_name": "Correctionville"
     },
     "new-coop-creston-1": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4475,
@@ -41352,7 +41352,7 @@
       "source_name": "Creston 1"
     },
     "new-coop-creston-2": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.3975,
@@ -41420,7 +41420,7 @@
       "source_name": "Creston 2"
     },
     "new-coop-davis-city": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4775,
@@ -41548,7 +41548,7 @@
       "source_name": "Davis City"
     },
     "new-coop-dickens": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4675,
@@ -41676,7 +41676,7 @@
       "source_name": "Dickens"
     },
     "new-coop-dows": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4475,
@@ -41804,7 +41804,7 @@
       "source_name": "Dows"
     },
     "new-coop-duncombe": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.3975,
@@ -41932,7 +41932,7 @@
       "source_name": "Duncombe"
     },
     "new-coop-essex": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4475,
@@ -42060,7 +42060,7 @@
       "source_name": "Essex"
     },
     "new-coop-everly": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4475,
@@ -42188,7 +42188,7 @@
       "source_name": "Everly"
     },
     "new-coop-fostoria": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4675,
@@ -42316,7 +42316,7 @@
       "source_name": "Fostoria"
     },
     "new-coop-garner": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4675,
@@ -42444,7 +42444,7 @@
       "source_name": "Garner"
     },
     "new-coop-glidden": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.3975,
@@ -42572,7 +42572,7 @@
       "source_name": "Glidden"
     },
     "new-coop-greenville": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4675,
@@ -42700,7 +42700,7 @@
       "source_name": "Greenville"
     },
     "new-coop-gruver": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4475,
@@ -42828,7 +42828,7 @@
       "source_name": "Gruver"
     },
     "new-coop-hornick": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4775,
@@ -42956,7 +42956,7 @@
       "source_name": "Hornick"
     },
     "new-coop-humboldt": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.3975,
@@ -43084,7 +43084,7 @@
       "source_name": "Humboldt"
     },
     "new-coop-humeston": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4475,
@@ -43212,7 +43212,7 @@
       "source_name": "Humeston"
     },
     "new-coop-klemme": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4675,
@@ -43340,7 +43340,7 @@
       "source_name": "Klemme"
     },
     "new-coop-knierim": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.3975,
@@ -43468,7 +43468,7 @@
       "source_name": "Knierim"
     },
     "new-coop-knoke": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.3975,
@@ -43596,7 +43596,7 @@
       "source_name": "Knoke"
     },
     "new-coop-lamoni": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4775,
@@ -43724,7 +43724,7 @@
       "source_name": "Lamoni"
     },
     "new-coop-lanesboro": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.3975,
@@ -43852,7 +43852,7 @@
       "source_name": "Lanesboro"
     },
     "new-coop-langdon": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4675,
@@ -43980,7 +43980,7 @@
       "source_name": "Langdon"
     },
     "new-coop-lanyon": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.3975,
@@ -44108,7 +44108,7 @@
       "source_name": "Lanyon"
     },
     "new-coop-lidderdale": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.3975,
@@ -44236,7 +44236,7 @@
       "source_name": "Lidderdale"
     },
     "new-coop-lohrville": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.3975,
@@ -44364,7 +44364,7 @@
       "source_name": "Lohrville"
     },
     "new-coop-luverne": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4675,
@@ -44492,7 +44492,7 @@
       "source_name": "LuVerne"
     },
     "new-coop-mallard": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4475,
@@ -44620,7 +44620,7 @@
       "source_name": "Mallard"
     },
     "new-coop-mapleton": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4775,
@@ -44748,7 +44748,7 @@
       "source_name": "Mapleton"
     },
     "new-coop-milford": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4675,
@@ -44876,7 +44876,7 @@
       "source_name": "Milford"
     },
     "new-coop-mt-ayr": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4775,
@@ -45004,7 +45004,7 @@
       "source_name": "Mt. Ayr"
     },
     "new-coop-onawa": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4775,
@@ -45132,7 +45132,7 @@
       "source_name": "Onawa"
     },
     "new-coop-osceola": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.3975,
@@ -45260,7 +45260,7 @@
       "source_name": "Osceola"
     },
     "new-coop-otho": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.3975,
@@ -45388,7 +45388,7 @@
       "source_name": "Otho"
     },
     "new-coop-palmer": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.3975,
@@ -45516,7 +45516,7 @@
       "source_name": "Palmer"
     },
     "new-coop-pierson": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4775,
@@ -45644,7 +45644,7 @@
       "source_name": "Pierson"
     },
     "new-coop-pomeroy": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.3975,
@@ -45772,7 +45772,7 @@
       "source_name": "Pomeroy"
     },
     "new-coop-rands": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.3975,
@@ -45900,7 +45900,7 @@
       "source_name": "Rands"
     },
     "new-coop-red-oak": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.3975,
@@ -46028,7 +46028,7 @@
       "source_name": "Red Oak"
     },
     "new-coop-roelyn": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.3975,
@@ -46156,7 +46156,7 @@
       "source_name": "Roelyn"
     },
     "new-coop-rowan": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4475,
@@ -46284,7 +46284,7 @@
       "source_name": "Rowan"
     },
     "new-coop-sloan": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4775,
@@ -46412,7 +46412,7 @@
       "source_name": "Sloan"
     },
     "new-coop-superior": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4675,
@@ -46540,7 +46540,7 @@
       "source_name": "Superior"
     },
     "new-coop-ute": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4775,
@@ -46668,7 +46668,7 @@
       "source_name": "Ute"
     },
     "new-coop-villisca": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4475,
@@ -46796,7 +46796,7 @@
       "source_name": "Villisca"
     },
     "new-coop-vincent": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.3975,
@@ -46924,7 +46924,7 @@
       "source_name": "Vincent"
     },
     "new-coop-washta": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4775,
@@ -47052,7 +47052,7 @@
       "source_name": "Washta"
     },
     "new-coop-west-bend": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4475,
@@ -47180,7 +47180,7 @@
       "source_name": "West Bend"
     },
     "new-coop-whiting": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4775,
@@ -47308,7 +47308,7 @@
       "source_name": "Whiting"
     },
     "new-coop-whittemore": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4175,
@@ -47436,7 +47436,7 @@
       "source_name": "Whittemore"
     },
     "new-coop-woolstock": {
-      "as_of": "2026-11-30T21:15:07Z",
+      "as_of": "2026-11-30T21:45:07Z",
       "bids": [
         {
           "basis": -0.4475,
@@ -47564,7 +47564,7 @@
       "source_name": "Woolstock"
     },
     "new-vision-co-op-adrian-mn": {
-      "as_of": "2026-11-30T15:05:54Z",
+      "as_of": "2026-11-30T15:37:21Z",
       "bids": [
         {
           "basis": -0.75,
@@ -47594,7 +47594,7 @@
       "source_name": "ADRIAN"
     },
     "new-vision-co-op-beaver-creek-mn": {
-      "as_of": "2026-11-30T15:05:54Z",
+      "as_of": "2026-11-30T15:37:21Z",
       "bids": [
         {
           "basis": -0.65,
@@ -47624,7 +47624,7 @@
       "source_name": "BEAVER CREEK"
     },
     "new-vision-co-op-brewster-mn": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.45,
@@ -47830,7 +47830,7 @@
       "source_name": "BREWSTER"
     },
     "new-vision-co-op-dundee-mn": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.55,
@@ -48036,7 +48036,7 @@
       "source_name": "DUNDEE"
     },
     "new-vision-co-op-ellsworth-mn": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.45,
@@ -48242,7 +48242,7 @@
       "source_name": "ELLSWORTH"
     },
     "new-vision-co-op-heron-lake-mn": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.45,
@@ -48448,7 +48448,7 @@
       "source_name": "HERON LAKE"
     },
     "new-vision-co-op-hills-terminal-mn": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.45,
@@ -48654,7 +48654,7 @@
       "source_name": "HILLS TERMINAL"
     },
     "new-vision-co-op-jeffers-mn": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.55,
@@ -48860,7 +48860,7 @@
       "source_name": "JEFFERS"
     },
     "new-vision-co-op-magnolia-mn": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.35,
@@ -49066,7 +49066,7 @@
       "source_name": "MAGNOLIA"
     },
     "new-vision-co-op-mankato-mn": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.55,
@@ -49195,7 +49195,7 @@
       "source_name": "MANKATO"
     },
     "new-vision-co-op-miloma-mn": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.45,
@@ -49401,7 +49401,7 @@
       "source_name": "MILOMA"
     },
     "new-vision-co-op-mountain-lake-mn": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.45,
@@ -49607,7 +49607,7 @@
       "source_name": "MOUNTAIN LAKE"
     },
     "new-vision-co-op-reading-mn": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.55,
@@ -49813,7 +49813,7 @@
       "source_name": "READING"
     },
     "new-vision-co-op-wilmont-mn": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.55,
@@ -50019,7 +50019,7 @@
       "source_name": "WILMONT"
     },
     "new-vision-co-op-windom-mn": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.45,
@@ -50225,7 +50225,7 @@
       "source_name": "WINDOM"
     },
     "new-vision-co-op-worthington-mn": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.45,
@@ -50431,7 +50431,7 @@
       "source_name": "WORTHINGTON"
     },
     "north-iowa-coop-clear-lake": {
-      "as_of": "2026-11-30T15:04:27Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.445,
@@ -50549,7 +50549,7 @@
       "source_name": "Clear Lake"
     },
     "north-iowa-coop-plymouth": {
-      "as_of": "2026-11-30T15:04:27Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.445,
@@ -50667,7 +50667,7 @@
       "source_name": "Plymouth"
     },
     "north-iowa-coop-portland": {
-      "as_of": "2026-11-30T15:04:27Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.445,
@@ -50785,7 +50785,7 @@
       "source_name": "Portland"
     },
     "north-iowa-coop-thornton": {
-      "as_of": "2026-11-30T15:04:27Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.445,
@@ -50903,7 +50903,7 @@
       "source_name": "Thornton"
     },
     "pine-lake-corn-processors": {
-      "as_of": "2026-11-30T15:10:21Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.2475,
@@ -51021,7 +51021,7 @@
       "source_name": "Pine Lake"
     },
     "plymouth-energy-merrill-ethanol": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.135,
@@ -51106,7 +51106,7 @@
       "source_name": "Plymouth Energy-Merrill"
     },
     "poet-ashton-ethanol": {
-      "as_of": "2026-11-30T21:18:04Z",
+      "as_of": "2026-11-30T21:48:03Z",
       "bids": [
         {
           "basis": -0.28,
@@ -51204,7 +51204,7 @@
       "source_name": "Ashton, IA"
     },
     "poet-bingham-lake-mn-ethanol": {
-      "as_of": "2026-11-30T21:18:08Z",
+      "as_of": "2026-11-30T21:48:07Z",
       "bids": [
         {
           "basis": -0.35,
@@ -51342,7 +51342,7 @@
       "source_name": "Bingham Lake, MN"
     },
     "poet-biorefining-coon-rapids-ethanol": {
-      "as_of": "2026-11-30T21:18:16Z",
+      "as_of": "2026-11-30T21:48:15Z",
       "bids": [
         {
           "basis": -0.28,
@@ -51400,7 +51400,7 @@
       "source_name": "Coon Rapids, IA"
     },
     "poet-corning-ethanol": {
-      "as_of": "2026-11-30T21:18:18Z",
+      "as_of": "2026-11-30T21:48:17Z",
       "bids": [
         {
           "basis": -0.23,
@@ -51498,7 +51498,7 @@
       "source_name": "Corning, IA"
     },
     "poet-emmetsburg-ethanol": {
-      "as_of": "2026-11-30T21:18:20Z",
+      "as_of": "2026-11-30T21:48:19Z",
       "bids": [
         {
           "basis": -0.25,
@@ -51626,7 +51626,7 @@
       "source_name": "Emmetsburg, IA"
     },
     "poet-gowrie-ethanol": {
-      "as_of": "2026-11-30T21:18:30Z",
+      "as_of": "2026-11-30T21:48:29Z",
       "bids": [
         {
           "basis": -0.18,
@@ -51734,7 +51734,7 @@
       "source_name": "Gowrie, IA"
     },
     "poet-hanlontown-ethanol": {
-      "as_of": "2026-11-30T21:18:34Z",
+      "as_of": "2026-11-30T21:48:33Z",
       "bids": [
         {
           "basis": -0.37,
@@ -51792,7 +51792,7 @@
       "source_name": "Hanlontown, IA"
     },
     "poet-jewell-ethanol": {
-      "as_of": "2026-11-30T21:18:40Z",
+      "as_of": "2026-11-30T21:48:39Z",
       "bids": [
         {
           "basis": -0.27,
@@ -51880,7 +51880,7 @@
       "source_name": "Jewell, IA"
     },
     "poet-laddonia-mo-ethanol": {
-      "as_of": "2026-11-30T21:18:42Z",
+      "as_of": "2026-11-30T21:48:41Z",
       "bids": [
         {
           "basis": -0.12,
@@ -51968,7 +51968,7 @@
       "source_name": "Laddonia, MO"
     },
     "poet-lake-crystal-mn-ethanol": {
-      "as_of": "2026-11-30T21:18:44Z",
+      "as_of": "2026-11-30T21:48:43Z",
       "bids": [
         {
           "basis": -0.45,
@@ -52176,7 +52176,7 @@
       "source_name": "Lake Crystal, MN"
     },
     "poet-macon-mo-ethanol": {
-      "as_of": "2026-11-30T21:18:48Z",
+      "as_of": "2026-11-30T21:48:47Z",
       "bids": [
         {
           "basis": -0.13,
@@ -52284,7 +52284,7 @@
       "source_name": "Macon, MO"
     },
     "poet-preston-mn-ethanol": {
-      "as_of": "2026-11-30T21:19:02Z",
+      "as_of": "2026-11-30T21:49:01Z",
       "bids": [
         {
           "basis": -0.48,
@@ -52382,7 +52382,7 @@
       "source_name": "Preston, MN"
     },
     "pro-coop-ayrshire": {
-      "as_of": "2026-11-30T15:04:27Z",
+      "as_of": "2026-11-30T15:34:30Z",
       "bids": [
         {
           "basis": -0.3475,
@@ -52456,7 +52456,7 @@
       "source_name": "AYRSHIRE.IA"
     },
     "pro-coop-bradgate-elevator": {
-      "as_of": "2026-11-30T15:04:27Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4675,
@@ -52607,7 +52607,7 @@
       "source_name": "BRADGATE.IA"
     },
     "pro-coop-gilmore-city-elevator": {
-      "as_of": "2026-11-30T15:04:27Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4975,
@@ -52747,7 +52747,7 @@
       "source_name": "GILMORE CITY.IA"
     },
     "pro-coop-graettinger": {
-      "as_of": "2026-11-30T15:04:27Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4875,
@@ -52898,7 +52898,7 @@
       "source_name": "GRAETTINGER.IA"
     },
     "pro-coop-havelock": {
-      "as_of": "2026-11-30T15:04:27Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4675,
@@ -53049,7 +53049,7 @@
       "source_name": "HAVELOCK.IA"
     },
     "pro-coop-manson": {
-      "as_of": "2026-11-30T15:04:27Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4675,
@@ -53200,7 +53200,7 @@
       "source_name": "MANSON.IA"
     },
     "pro-coop-pioneer": {
-      "as_of": "2026-11-30T15:04:27Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4675,
@@ -53351,7 +53351,7 @@
       "source_name": "PIONEER.IA"
     },
     "pro-coop-plover-elevator": {
-      "as_of": "2026-11-30T15:04:27Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4675,
@@ -53502,7 +53502,7 @@
       "source_name": "PLOVER.IA"
     },
     "pro-coop-pocahontas-elevator": {
-      "as_of": "2026-11-30T15:04:27Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4675,
@@ -53642,7 +53642,7 @@
       "source_name": "POCAHONTAS.IA"
     },
     "pro-coop-rolfe-grain-elevator": {
-      "as_of": "2026-11-30T15:04:27Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4675,
@@ -53793,7 +53793,7 @@
       "source_name": "ROLFE.IA"
     },
     "pro-coop-ruthven": {
-      "as_of": "2026-11-30T15:04:27Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4875,
@@ -53944,7 +53944,7 @@
       "source_name": "RUTHVEN.IA"
     },
     "pro-coop-rutland": {
-      "as_of": "2026-11-30T15:04:27Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4675,
@@ -54095,7 +54095,7 @@
       "source_name": "RUTLAND.IA"
     },
     "pro-coop-terril": {
-      "as_of": "2026-11-30T15:04:27Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4875,
@@ -54246,7 +54246,7 @@
       "source_name": "TERRIL.IA"
     },
     "pro-coop-wallingford": {
-      "as_of": "2026-11-30T15:04:27Z",
+      "as_of": "2026-11-30T15:35:02Z",
       "bids": [
         {
           "basis": -0.4875,
@@ -54397,7 +54397,7 @@
       "source_name": "WALLINGFORD.IA"
     },
     "silveredge-cooperative-edgewood-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.4675,
@@ -54504,7 +54504,7 @@
       "source_name": "Edgewood"
     },
     "siouxland-energy-cooperative-sioux-center-ethanol": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.3275,
@@ -54633,7 +54633,7 @@
       "source_name": "Siouxland Energy"
     },
     "smithfield-grain-feed-mill-allerton": {
-      "as_of": "2026-11-30T21:17:37Z",
+      "as_of": "2026-11-30T21:47:35Z",
       "bids": [
         {
           "basis": -0.3,
@@ -54668,7 +54668,7 @@
       "source_name": "Allerton"
     },
     "southeastern-grain-laclede-mo-smithfield": {
-      "as_of": "2026-11-30T21:17:37Z",
+      "as_of": "2026-11-30T21:47:35Z",
       "bids": [
         {
           "basis": -0.4,
@@ -54694,7 +54694,7 @@
       "source_name": "Laclede"
     },
     "stateline-armstrong-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.465,
@@ -54834,7 +54834,7 @@
       "source_name": "Armstrong"
     },
     "stateline-cooperative-burt-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.325,
@@ -54974,7 +54974,7 @@
       "source_name": "North Burt"
     },
     "stateline-cooperative-marna-blue-earth-mn": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.595,
@@ -55114,7 +55114,7 @@
       "source_name": "Marna"
     },
     "stateline-cylinder-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.465,
@@ -55254,7 +55254,7 @@
       "source_name": "Cylinder"
     },
     "stateline-fenton-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.465,
@@ -55394,7 +55394,7 @@
       "source_name": "Fenton"
     },
     "stateline-lakota-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.465,
@@ -55534,7 +55534,7 @@
       "source_name": "Lakota"
     },
     "stateline-ledyard-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.465,
@@ -55674,7 +55674,7 @@
       "source_name": "Ledyard"
     },
     "stateline-ringsted-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.465,
@@ -55814,7 +55814,7 @@
       "source_name": "Ringsted"
     },
     "stateline-swea-city-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.465,
@@ -55954,7 +55954,7 @@
       "source_name": "Swea City"
     },
     "tama-benton-clutier-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.4975,
@@ -56050,7 +56050,7 @@
       "source_name": "Clutier"
     },
     "tama-benton-cooperative-dysart-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.4975,
@@ -56146,7 +56146,7 @@
       "source_name": "Dysart"
     },
     "tama-benton-vinton-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.4975,
@@ -56249,7 +56249,7 @@
       "stale": true
     },
     "two-rivers-cooperative-pella-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.325,
@@ -56433,7 +56433,7 @@
       "source_name": "PELLA"
     },
     "two-rivers-monroe-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.325,
@@ -56617,7 +56617,7 @@
       "source_name": "MONROE"
     },
     "two-rivers-otley-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.325,
@@ -56801,7 +56801,7 @@
       "source_name": "OTLEY"
     },
     "two-rivers-tracy-ia": {
-      "as_of": "2026-11-30T15:12:37Z",
+      "as_of": "2026-11-30T15:41:24Z",
       "bids": [
         {
           "basis": -0.325,
@@ -56985,7 +56985,7 @@
       "source_name": "TRACY"
     },
     "united-cooperatives-osborn-mo": {
-      "as_of": "2026-11-30T15:07:23Z",
+      "as_of": "2026-11-30T15:37:26Z",
       "bids": [
         {
           "basis": -0.355,
@@ -57037,7 +57037,7 @@
       "source_name": "Osborn"
     },
     "united-cooperatives-plattsburg-mo": {
-      "as_of": "2026-11-30T15:06:31Z",
+      "as_of": "2026-11-30T15:37:21Z",
       "bids": [
         {
           "basis": -0.355,
@@ -57070,329 +57070,329 @@
   "sources": {
     "agricharts:agpartners": {
       "bids": 85,
-      "fetched_at": "2026-11-30T21:17:41Z",
+      "fetched_at": "2026-11-30T21:47:39Z",
       "label": "Ag Partners Cooperative",
       "locations": 22,
       "ok": true
     },
     "agricharts:agstate": {
       "bids": 547,
-      "fetched_at": "2026-11-30T21:17:49Z",
+      "fetched_at": "2026-11-30T21:47:48Z",
       "label": "AgState",
       "locations": 28,
       "ok": true
     },
     "agricharts:buchheit": {
       "bids": 28,
-      "fetched_at": "2026-11-30T21:17:43Z",
+      "fetched_at": "2026-11-30T21:47:41Z",
       "label": "Buchheit",
       "locations": 4,
       "ok": true
     },
     "agricharts:butterfield": {
       "bids": 6,
-      "fetched_at": "2026-11-30T21:17:42Z",
+      "fetched_at": "2026-11-30T21:47:40Z",
       "label": "Butterfield & Associates Grain",
       "locations": 1,
       "ok": true
     },
     "agricharts:cargillus": {
       "bids": 1033,
-      "fetched_at": "2026-11-30T21:17:30Z",
+      "fetched_at": "2026-11-30T21:47:29Z",
       "label": "Cargill",
       "locations": 76,
       "ok": true
     },
     "agricharts:cgb": {
-      "bids": 722,
-      "fetched_at": "2026-11-30T21:23:42Z",
+      "bids": 721,
+      "fetched_at": "2026-11-30T21:53:41Z",
       "label": "CGB",
       "locations": 86,
       "ok": true
     },
     "agricharts:coopfe": {
       "bids": 424,
-      "fetched_at": "2026-11-30T21:23:43Z",
+      "fetched_at": "2026-11-30T21:53:42Z",
       "label": "CFE",
       "locations": 20,
       "ok": true
     },
     "agricharts:craiggrain": {
       "bids": 9,
-      "fetched_at": "2026-11-30T21:17:43Z",
+      "fetched_at": "2026-11-30T21:47:41Z",
       "label": "Craig Supply & Grain",
       "locations": 1,
       "ok": true
     },
     "agricharts:cvacoop": {
       "bids": 457,
-      "fetched_at": "2026-11-30T21:15:04Z",
+      "fetched_at": "2026-11-30T21:45:04Z",
       "label": "Central Valley Ag",
       "locations": 54,
       "ok": true
     },
     "agricharts:faasfeed": {
       "bids": 4,
-      "fetched_at": "2026-11-30T21:17:38Z",
+      "fetched_at": "2026-11-30T21:47:36Z",
       "label": "Faas Feed & Grain",
       "locations": 2,
       "ok": true
     },
     "agricharts:farmerselevator": {
       "bids": 4,
-      "fetched_at": "2026-11-30T21:17:41Z",
+      "fetched_at": "2026-11-30T21:47:39Z",
       "label": "Farmers Elevator & Exchange",
       "locations": 1,
       "ok": true
     },
     "agricharts:farmerselevatorco": {
       "bids": 3,
-      "fetched_at": "2026-11-30T21:17:43Z",
+      "fetched_at": "2026-11-30T21:47:41Z",
       "label": "Farmers Elevator & Supply (Clinton)",
       "locations": 1,
       "ok": true
     },
     "agricharts:farmerswin": {
       "bids": 171,
-      "fetched_at": "2026-11-30T21:17:39Z",
+      "fetched_at": "2026-11-30T21:47:37Z",
       "label": "Farmers Win Coop",
       "locations": 18,
       "ok": true
     },
     "agricharts:goldeagle": {
       "bids": 140,
-      "fetched_at": "2026-11-30T21:15:04Z",
+      "fetched_at": "2026-11-30T21:45:05Z",
       "label": "Gold Eagle Co-op",
       "locations": 21,
       "ok": true
     },
     "agricharts:hartog": {
       "bids": 24,
-      "fetched_at": "2026-11-30T21:17:37Z",
+      "fetched_at": "2026-11-30T21:47:35Z",
       "label": "Hartog Elevator",
       "locations": 6,
       "ok": true
     },
     "agricharts:hullcoop": {
       "bids": 12,
-      "fetched_at": "2026-11-30T21:17:39Z",
+      "fetched_at": "2026-11-30T21:47:37Z",
       "label": "Hull Cooperative",
       "locations": 1,
       "ok": true
     },
     "agricharts:innovativeag": {
       "bids": 694,
-      "fetched_at": "2026-11-30T21:23:42Z",
+      "fetched_at": "2026-11-30T21:53:41Z",
       "label": "Innovative Ag Services",
       "locations": 47,
       "ok": true
     },
     "agricharts:jbslivepork": {
       "bids": 80,
-      "fetched_at": "2026-11-30T21:23:45Z",
+      "fetched_at": "2026-11-30T21:53:44Z",
       "label": "JBS Live Pork",
       "locations": 9,
       "ok": true
     },
     "agricharts:keycoop": {
       "bids": 300,
-      "fetched_at": "2026-11-30T21:23:41Z",
+      "fetched_at": "2026-11-30T21:53:40Z",
       "label": "Key Cooperative",
       "locations": 27,
       "ok": true
     },
     "agricharts:meadowland": {
       "bids": 14,
-      "fetched_at": "2026-11-30T21:17:38Z",
+      "fetched_at": "2026-11-30T21:47:36Z",
       "label": "Meadowland Farmers Coop",
       "locations": 1,
       "ok": true
     },
     "agricharts:midiowa": {
       "bids": 129,
-      "fetched_at": "2026-11-30T21:15:05Z",
+      "fetched_at": "2026-11-30T21:45:06Z",
       "label": "Mid Iowa Co-op",
       "locations": 30,
       "ok": true
     },
     "agricharts:midmissourienergy": {
       "bids": 10,
-      "fetched_at": "2026-11-30T21:17:40Z",
+      "fetched_at": "2026-11-30T21:47:39Z",
       "label": "Mid-Missouri Energy",
       "locations": 1,
       "ok": true
     },
     "agricharts:montrose": {
       "bids": 2,
-      "fetched_at": "2026-11-30T21:17:42Z",
+      "fetched_at": "2026-11-30T21:47:40Z",
       "label": "Montrose Grain and Supply",
       "locations": 1,
       "ok": true
     },
     "agricharts:newvision": {
       "bids": 267,
-      "fetched_at": "2026-11-30T21:17:47Z",
+      "fetched_at": "2026-11-30T21:47:45Z",
       "label": "New Vision Co-op",
       "locations": 22,
       "ok": true
     },
     "agricharts:nicoop": {
       "bids": 40,
-      "fetched_at": "2026-11-30T21:15:06Z",
+      "fetched_at": "2026-11-30T21:45:06Z",
       "label": "North Iowa Co-op",
       "locations": 4,
       "ok": true
     },
     "agricharts:plymouthenergy": {
       "bids": 457,
-      "fetched_at": "2026-11-30T21:17:44Z",
+      "fetched_at": "2026-11-30T21:47:42Z",
       "label": "Plymouth Energy",
       "locations": 54,
       "ok": true
     },
     "agricharts:procooperative": {
       "bids": 186,
-      "fetched_at": "2026-11-30T21:15:05Z",
+      "fetched_at": "2026-11-30T21:45:05Z",
       "label": "Pro Cooperative",
       "locations": 16,
       "ok": true
     },
     "agricharts:silveredgecoop": {
       "bids": 9,
-      "fetched_at": "2026-11-30T21:23:45Z",
+      "fetched_at": "2026-11-30T21:53:44Z",
       "label": "SilverEdge Cooperative",
       "locations": 1,
       "ok": true
     },
     "agricharts:siouxlandenergy": {
       "bids": 11,
-      "fetched_at": "2026-11-30T21:17:40Z",
+      "fetched_at": "2026-11-30T21:47:38Z",
       "label": "Siouxland Energy Cooperative",
       "locations": 1,
       "ok": true
     },
     "agricharts:statelinecoop": {
       "bids": 126,
-      "fetched_at": "2026-11-30T21:23:43Z",
+      "fetched_at": "2026-11-30T21:53:43Z",
       "label": "Stateline Cooperative",
       "locations": 11,
       "ok": true
     },
     "agricharts:tamabentoncoop": {
       "bids": 46,
-      "fetched_at": "2026-11-30T21:23:44Z",
+      "fetched_at": "2026-11-30T21:53:43Z",
       "label": "Tama-Benton Cooperative",
       "locations": 9,
       "ok": true
     },
     "agricharts:tworivers": {
       "bids": 64,
-      "fetched_at": "2026-11-30T21:23:44Z",
+      "fetched_at": "2026-11-30T21:53:44Z",
       "label": "Two Rivers Cooperative",
       "locations": 4,
       "ok": true
     },
     "agricharts:useunited": {
       "bids": 6,
-      "fetched_at": "2026-11-30T21:17:40Z",
+      "fetched_at": "2026-11-30T21:47:38Z",
       "label": "United Cooperatives (MO)",
       "locations": 2,
       "ok": true
     },
     "bushel:agp": {
       "bids": 50,
-      "fetched_at": "2026-11-30T21:17:33Z",
+      "fetched_at": "2026-11-30T21:47:31Z",
       "label": "AGP",
       "locations": 15,
       "ok": true
     },
     "bushel:chs": {
       "bids": 1118,
-      "fetched_at": "2026-11-30T21:17:31Z",
+      "fetched_at": "2026-11-30T21:47:29Z",
       "label": "CHS",
       "locations": 148,
       "ok": true
     },
     "bushel:scoular": {
       "bids": 147,
-      "fetched_at": "2026-11-30T21:17:35Z",
+      "fetched_at": "2026-11-30T21:47:33Z",
       "label": "The Scoular Company",
       "locations": 47,
       "ok": true
     },
     "bushel:smithfield": {
       "bids": 61,
-      "fetched_at": "2026-11-30T21:17:37Z",
+      "fetched_at": "2026-11-30T21:47:35Z",
       "label": "Smithfield",
       "locations": 39,
       "ok": true
     },
     "cihedging:eliteoctane": {
       "bids": 20,
-      "fetched_at": "2026-11-30T21:17:45Z",
+      "fetched_at": "2026-11-30T21:47:43Z",
       "label": "Elite Octane",
       "locations": 1,
       "ok": true
     },
     "cihedging:goldengrain": {
       "bids": 10,
-      "fetched_at": "2026-11-30T21:17:53Z",
+      "fetched_at": "2026-11-30T21:47:52Z",
       "label": "Golden Grain Energy",
       "locations": 1,
       "ok": true
     },
     "cihedging:littlesioux": {
       "bids": 20,
-      "fetched_at": "2026-11-30T21:17:47Z",
+      "fetched_at": "2026-11-30T21:47:45Z",
       "label": "Little Sioux Corn Processors",
       "locations": 1,
       "ok": true
     },
     "fivestar": {
       "bids": 300,
-      "fetched_at": "2026-11-30T21:17:53Z",
+      "fetched_at": "2026-11-30T21:47:52Z",
       "label": "Five Star Cooperative",
       "locations": 21,
       "ok": true
     },
     "gradable:adm": {
       "bids": 1358,
-      "fetched_at": "2026-11-30T21:23:40Z",
+      "fetched_at": "2026-11-30T21:53:39Z",
       "label": "ADM (Gradable)",
       "locations": 107,
       "ok": true
     },
     "gradable:poet": {
       "bids": 308,
-      "fetched_at": "2026-11-30T21:19:08Z",
+      "fetched_at": "2026-11-30T21:49:07Z",
       "label": "POET Biorefining",
       "locations": 35,
       "ok": true
     },
     "heartland": {
       "bids": 624,
-      "fetched_at": "2026-11-30T21:15:03Z",
+      "fetched_at": "2026-11-30T21:45:03Z",
       "label": "Heartland Co-op",
       "locations": 74,
       "ok": true
     },
     "landus": {
       "bids": 558,
-      "fetched_at": "2026-11-30T21:17:29Z",
+      "fetched_at": "2026-11-30T21:47:27Z",
       "label": "Landus Cooperative",
       "locations": 49,
       "ok": true
     },
     "newcoop": {
       "bids": 822,
-      "fetched_at": "2026-11-30T21:15:07Z",
+      "fetched_at": "2026-11-30T21:45:07Z",
       "label": "NEW Cooperative",
       "locations": 69,
       "ok": true
     },
     "nexus": {
       "bids": 624,
-      "fetched_at": "2026-11-30T21:17:48Z",
+      "fetched_at": "2026-11-30T21:47:47Z",
       "label": "Nexus Cooperative",
       "locations": 35,
       "ok": true
